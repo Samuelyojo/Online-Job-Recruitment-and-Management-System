@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/unknownPage.css">
+</head>
+<body>
+     <header id="header">
+        <div id="header-box" style="background-color:aquamarine;">
+            <img src="images/logo.png" alt="logo for our web" >
+            <h3>Job matcher</h3>
+
+            <h2>Welcome to our web</h2>
+
+            <a href="">Home</a>
+            <a href="">About us</a>
+            <a href="">To contact us...</a>
+
+            <button>Sign_in</button>
+            <button>Sign_up</button>
+        </div>
+    </header>
+
+    <main id="main">
+        <div id="side-bar" style="background-color: rgb(101, 101, 161); color: aliceblue;">
+            <br>
+            <input id="search-bar" type="text" placeholder="Search">
+            
+
+            <h5 style="font-size: larger;">Filter by...</h5>
+
+            <div class="job-list"  onclick="filterJob()" style="cursor: pointer;">
+                Job type 1
+            </div>
+            <div class="job-list"  onclick="filterJob()" style="cursor: pointer;">
+                Job type 2
+            </div>
+            <div class="job-list"  onclick="filterJob()" style="cursor: pointer;">
+                Job type 3
+            </div>
+            <div class="job-list"  onclick="filterJob()" style="cursor: pointer;">
+                Job type n
+            </div>
+        </div>
+       
+        <div id="job-container">
+            <div class="job-box">
+                <img src="images/jobimg.png" alt="descriptive image">
+                <h3>Job title</h3>
+                <p>Description about the job</p>
+            </div>
+
+            <div class="job-box">
+                <img src="images/jobimg.png" alt="descriptive image">
+                <h3>Job title</h3>
+                <p>Description about the job</p>
+            </div>
+
+            <div class="job-box">
+                <img src="images/jobimg.png" alt="descriptive image">
+                <h3>Job title</h3>
+                <p>Description about the job</p>
+            </div>
+        </div>
+    </main>
+
+
+</body>
+</html>
