@@ -108,6 +108,46 @@ main{
 .Manage-Upcoming-Interviews p{
     border-bottom: 1px solid #5d372b;
 }
+
+.Job-Description{
+    background-color: #f3e4d7;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Job-Form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Form-row{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+
+.Edit-Job-Card{
+    background-color: #f3e4d7;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    
+}
+.Edit-Job-Table {
+    border-collapse: collapse;
+    width: 50%;
+}
+.Edit-Job-Table tr td {
+    border: 1px solid #28180c;
+    padding: 6px;
+}
+
 footer{
     color:rgb(205, 171, 149);
     display: flex;

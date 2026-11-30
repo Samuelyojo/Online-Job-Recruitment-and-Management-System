@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Post Job</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <nav>
@@ -13,42 +14,59 @@
         <a href="Jobs.html">Browse Jobs</a>
         <a href="Companies.html">Companies</a>
         <a href="../index.html">Logout</a>
+        <a href="Employer-Dashboard.html">Dashboard</a>
     </nav>
     <main>
-        <div>
+        <div class="Job-Description">
             <h2>Fill in the job description</h2>
-            <form action="">
-                <label for="Job-Title">Job Title: </label>
-                <input type="text" id="Job-Title">
+            <form action="" class="Job-Form">
+                <div class="Form-row">
+                    <label for="Job-Title">Job Title: </label>
+                    <input type="text" id="Job-Title">
+                </div>
+                <div class="Form-row">
                 <label for="Type">Job Type</label>
-                <select name="Type" id="Type">
-                    <option value="Part-time">Part Time</option>
-                    <option value="Full-time">Full Time</option>
-                    <option value="Remote">Remote</option>
-                    <option value="Internship">Internship</option>
-                </select>            
-                <label for="Application-Deadline">Application Deadline: </label>
-                <input type="date" id="Application-Deadline">
-                <label for="Education-level">Education level: </label>
-                <select name="Education-level" id="Education-level">
-                    <option value="High-school">High school</option>
-                    <option value="Diploma">Diploma</option>
-                    <option value="Bachelor's-Degree">Bachelor's Degree</option>
-                    <option value="Master's Degree">Master's Degree</option>
-                </select> 
-                <label for="Salary">Salary: </label>
-                <input type="number" id="Salary">
-                <label for="location">Location: </label>
-                <input type="text" id="location">
-                <label for="Job-Description">Job Description</label>
-                <textarea id="Job-Description"></textarea>
-                <button type="reset">Clear</button>
-                <button type="submit">Post Job</button>
+                    <select name="Type" id="Type">
+                        <option value="Part-time">Part Time</option>
+                        <option value="Full-time">Full Time</option>
+                        <option value="Remote">Remote</option>
+                        <option value="Internship">Internship</option>
+                    </select> 
+                </div>  
+                <div class="Form-row">         
+                    <label for="Application-Deadline">Application Deadline: </label>
+                    <input type="date" id="Application-Deadline">
+                </div>
+                <div class="Form-row">
+                    <label for="Education-level">Education level: </label>
+                    <select name="Education-level" id="Education-level">
+                        <option value="High-school">High school</option>
+                        <option value="Diploma">Diploma</option>
+                        <option value="Bachelor's-Degree">Bachelor's Degree</option>
+                        <option value="Master's Degree">Master's Degree</option>
+                    </select> 
+                </div>
+                <div class="Form-row">
+                    <label for="Salary">Salary: </label>
+                    <input type="number" id="Salary">
+                </div>
+                <div class="Form-row">
+                    <label for="location">Location: </label>
+                    <input type="text" id="location">
+                </div>
+                <div class="Form-row">
+                    <label for="Job-Description">Job Description</label>
+                    <textarea id="Job-Description"></textarea>
+                </div>
+                <div class="Form-row">
+                    <button type="reset">Clear</button>
+                    <button type="submit">Post Job</button>
+                </div>
             </form>
         </div>
-        <div>
+        <div class="Edit-Job-Card">
             <h2>Edit Job Opening</h2>
-            <table>
+            <table class="Edit-Job-Table">
                 <tr>
                     <th>Job Title</th>
                     <th>Type and Location</th>
