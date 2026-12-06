@@ -3,9 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
     <title>Job Seeker Dashboard</title>
 </head>
 <body>
-    <h1>Dashboard</h1>
+    <section class="nav_sec">
+            <div class="prof_div">
+                <a href="Job-Seeker-Profile.html">
+                    <img class="profile" src="../images/login.png" alt="profile picture">
+                </a>  
+            </div>
+            <nav>
+                <a href="../index.html" class="nav_item">Home</a>
+                <a href="Jobs.html" class="nav_item">Jobs</a>
+                <a href="../about.html" class="nav_item">About</a>
+                <a href="../index.html" class="nav_item">Logout</a>
+            </nav>     
+                
+    </section>
+
+    <h1>Welcome, Seeker.</h1>
+    
+
+    <section class="stats">
+
+    <div class="stat_card">
+        <div>
+            <p class="stat_number">5</p>
+            <p class="stat_label">Applications</p>
+        </div>
+    </div>
+
+    <div class="stat_card">
+        <div>
+            <p class="stat_number">3</p>
+            <p class="stat_label">Saved Jobs</p>
+        </div>
+    </div>
+
+    <div class="stat_card">
+        <div>
+            <p class="stat_number">1</p>
+            <p class="stat_label">Interviews</p>
+        </div>
+    </div>
+
+    <div class="stat_card">
+        <div>
+            <p class="stat_number">67</p>
+            <p class="stat_label">Profile Views</p>
+        </div>
+    </div>
+
+</section>
+    
+
+
+<section class="applications">
+    <h2 class="section_title">My Applications</h2>
+
+    <div class="table_wrap">
+        <table class="app_table">
+            <thead>
+                <tr>
+                    <th>Job Title</th>
+                    <th>Company</th>
+                    <th>Date Applied</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Front-end Developer</td>
+                    <td>Apple</td>
+                    <td>Nov 15</td>
+                    <td>Applied</td>
+                    <td><a href="Job-Details.html" class="view_link">View</a></td>
+                </tr>
+                <tr>
+                    <td>Back-end Developer</td>
+                    <td>Google</td>
+                    <td>Nov 13</td>
+                    <td>Reviewing</td>
+                    <td><a href="Job-Details.html" class="view_link">View</a></td>
+                </tr>
+                <tr>
+                    <td>Full-stack Developer</td>
+                    <td>Microsoft</td>
+                    <td>Nov 12</td>
+                    <td>Interview</td>
+                    <td><a href="Job-Details.html" class="view_link">View</a></td>
+                </tr>
+                <tr>
+                    <td>System analyst</td>
+                    <td>Amazon</td>
+                    <td>Nov 11</td>
+                    <td>Applied</td>
+                    <td><a href="Job-Details.html" class="view_link">View</a></td>
+                </tr>
+                <tr>
+                    <td>IP Intern</td>
+                    <td>Nvidia</td>
+                    <td>Nov 10</td>
+                    <td>Rejected</td>
+                    <td><a href="Job-Details.html" class="view_link">View</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+</section>
+
+
+<section class="saved_jobs">
+    <h2 class="section_title">Saved Jobs</h2>
+
+    <div class="job_cards">
+
+        <div class="job_card">
+            <h3 class="job_title">System Analyst</h3>
+            <p class="job_company">Amazon</p>
+            <p class="job_type">Full-time</p>
+            <p class="job_salary">$70k - $90k</p>
+            <a href="Job-Details.html" class="view_link">View Job</a>
+        </div>
+
+        <div class="job_card">
+            <h3 class="job_title">Data Analyst</h3>
+            <p class="job_company">Meta</p>
+            <p class="job_type">Hybrid</p>
+            <p class="job_salary">$60k - $80k</p>
+            <a href="Job-Details.html" class="view_link">View Job</a>
+        </div>
+
+        <div class="job_card">
+            <h3 class="job_title">DevOps Engineer</h3>
+            <p class="job_company">Google</p>
+            <p class="job_type">Contract</p>
+            <p class="job_salary">$85k - $110k</p>
+            <a href="Job-Details.html" class="view_link">View Job</a>
+        </div>
+
+    </div>
+</section>
+
+
+<footer class="footer">
+    <p>&copy; 2026 Copyright. All rights reserved.</p>
+</footer>
+
+
 </body>
 </html>
