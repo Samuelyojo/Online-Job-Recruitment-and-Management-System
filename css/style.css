@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(9, 9, 15);
+    background-color: rgb(14, 14, 22);
     font-family: sans-serif;
     max-width: 1100px;
     margin: auto;
@@ -111,7 +111,7 @@ h1{
     background-color: rgb(32, 86, 131);
     border-bottom: 1px solid rgb(43, 48, 59);
 }
-td:hover{
+tr:hover td{
     background-color: rgb(4, 42, 255);
 }
 
@@ -124,7 +124,7 @@ td:hover{
 .footer{
     margin-top: 50px;
     padding: 20px;
-    background-color: rgb(9, 9, 15);
+    background-color: rgb(14, 14, 22);
     border-top: 1px solid white;
     text-align: center;
     color: white;
@@ -185,4 +185,38 @@ td:hover{
 }
 .view_link:hover{
     text-decoration: underline;
+}
+
+
+
+.activity{
+    margin-top: 35px;
+}
+.activity_list{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(32, 86, 131);
+    border: 1px solid rgb(43, 48, 59);
+    border-radius: 15px;
+}
+.activity_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid rgb(43, 48, 59);
+}
+
+.activity_text{
+    margin: 0px;
+    font-size: 15px;
+    color: rgb(158, 160, 163);
+}
+.activity_text strong{
+    color: white;
+}
+.activity_time{
+    font-size: 13px;
+    color: rgb(156, 163, 175);
 }
