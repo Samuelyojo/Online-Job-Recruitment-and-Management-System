@@ -1,7 +1,9 @@
 body{
-    margin: 2px;
+    margin: 0;
+    background-color:  hsl(209, 54%, 13%);
 }
 #header-box{
+    background-color: hsl(209, 54%, 25%);
     display: flex;
     width: 100%;
     height: 80px;
@@ -19,10 +21,8 @@ body{
     flex: 1.6;
     align-self: flex-end;
     margin-bottom: 8px;
+    color: hsl(208, 60%, 84%);
 }
-/* #header-box h2{
-    flex: 1;
-} */
 #my-links{
     flex:0.4; 
     align-self: flex-end;
@@ -30,21 +30,13 @@ body{
     display: flex;
     gap: 10px;
 }
-#header-box button{
-    width: 80px;
-    height: 40px;
-    cursor: pointer;
-    border: none;
-    border-radius: 6px;
-    margin: 6px;
-    background-color: hsl(187, 62%, 42%);
+#my-links a{
+    text-decoration: none;
+    color: hsl(208, 60%, 84%);
+    flex: auto;
 }
-#header-box button:hover{
-    background-color: hsl(187, 62%, 50%);
-}
-#header-box button:active{
-    background-color: hsl(187, 62%, 58%);
-}
+
+
 #first{
     display:flex;
     flex-direction: column;
@@ -52,9 +44,119 @@ body{
     align-items:center;
     height: 500px;
 }
-#second{
-    height: 500px;
+#first h1{
+    font-size: 5rem;
+    font-family: 'Times New Roman', Times, serif;
 }
-#threed{
+#first input{
+    font-size: 2rem;
+    border-radius: 10px;
+    border: none;
+}
+#feathered{
+    background-color:  hsl(209, 54%, 13%);
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    width: 100%;
+    flex: 1;
+    border-radius: 10px;
+}
+.jobs{
+    background-color:  hsl(209, 54%, 20%);
+    border: 3px solid  hsla(14, 37%, 27%, 0.87);
+    border-radius: 8px;
+    padding: 7px;
+    margin: 5px;
+    flex: auto;
+}
+#first img{
+    width: 200px;
+    height: 120px;
+}
+
+#second{
+    background-color: hsl(209, 54%, 13%);
     height: 500px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.descrption{
+    border: 3px solid hsla(14, 37%, 27%, 0.87);
+    margin: 5px;
+    padding: 10px 20px;
+    flex: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.text-part{
+    color: hsl(208, 60%, 84%);
+}
+#second img{
+    width: 250px;
+    height: 150px;
+}
+
+#auth-container {     
+  border-top: 4px solid hsl(208, 41%, 34%);   
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: auto;    
+  height: 200px;          
+}
+
+#content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+#text {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: hsl(208, 60%, 84%);
+}
+
+#mylinks {
+  display: flex;
+  gap: 15px;                      
+  flex-wrap: wrap;              
+  justify-content: center;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;    
+}
+
+.btn-registration {
+  background-color: #2563eb;       
+  color: #ffffff;
+  border: 2px solid #2563eb;
+}
+
+.btn-registration:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-login {
+  background-color: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+
+.btn-login:hover {
+  background-color: #eff6ff;    
 }
