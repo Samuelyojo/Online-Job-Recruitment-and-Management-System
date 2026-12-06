@@ -220,3 +220,119 @@ tr:hover td{
     font-size: 13px;
     color: rgb(156, 163, 175);
 }
+
+
+/*job details styles*/
+
+.job_header{
+    height: fit-content;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background-color: rgb(32, 86, 131);
+    border: 1px solid rgb(43, 48, 59);
+    border-radius: 15px;
+}
+
+
+.job_header_title{
+    font-size: 28px;
+    color: white;
+}
+.job_header_company{
+    font-size: 16px;
+    color: white;
+}
+.job_header_meta{
+    font-size: 14px;
+    color: rgb(156, 163, 175);
+}
+
+.btn_apply{
+    margin-right: 7px;
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(59, 130, 246);
+    border: 1px solid rgb(59, 130, 245);
+    border-radius: 10px;
+}
+.btn_apply:hover{
+    background-color: rgb(37, 99, 235);
+}
+.btn_save{
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid rgb(43, 48, 59);
+    border-radius: 10px;
+}
+.btn_save:hover{
+    border-color: rgb(59, 130, 246);
+}
+
+.job_block{
+    margin-bottom: 28px;
+}
+.job_text{
+    margin: 0px;
+    color: rgb(156, 163, 175);
+}
+.job_list{
+    margin: 0px;
+    color: rgb(156, 163, 175);
+}
+
+.skill_tags{
+    display: flex;
+    gap: 10px;
+}
+.skill_tag{
+    padding: 6px 14px;
+    font-size: 14px;
+    color: rgb(147, 197, 253);
+    background-color: rgb(30, 58, 138);
+    border-radius: 20px;
+}
+
+.overview_card{
+    padding: 20px;
+    margin-bottom: 16px;
+    background-color: rgb(32, 86, 131);
+    border: 1px solid rgb(43, 48, 59);
+    border-radius: 15px;
+}
+.overview_title{
+    margin: 0px 0px 12px;
+    font-size: 18px;
+    color: white;
+}
+.overview_text{
+    margin: 0px 0px 12px;
+    font-size: 14px;
+    color: rgb(156, 163, 175);
+}
+.overview_list{
+    margin: 0px;
+    padding: 0px;
+}
+.overview_list li{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0px;
+}
+
+.overview_label{
+    font-size: 14px;
+    color: rgb(156, 163, 175);
+}
+.overview_value{
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    text-align: right;
+}
