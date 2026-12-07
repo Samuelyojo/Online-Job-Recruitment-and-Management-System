@@ -1,0 +1,210 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: white;
+  background-color: #0F2132;
+}
+
+a {
+  color: #9b6756;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  padding: 0 20px;
+  overflow: hidden;
+  background-color: #0d1d2c;
+  border-bottom: 1px solid #5d372b;
+}
+
+nav a {
+  float: left;
+  padding: 16px 18px;
+}
+
+nav a:hover {
+  background-color: #5d372b;
+  text-decoration: none;
+}
+
+nav .logout {
+  float: right;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 25px auto;
+  overflow: hidden;
+}
+
+.side {
+  float: left;
+  width: 24%;
+  text-align: center;
+}
+
+.main {
+  float: right;
+  width: 74%;
+}
+
+.card {
+  padding: 22px;
+  margin-bottom: 20px;
+  background-color: #0d1d2c;
+  border: 1px solid #5d372b;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 12px auto;
+  line-height: 70px;
+  font-size: 24px;
+  font-weight: bold;
+  background-color: #0F2132;
+  border: 1px solid #5d372b;
+}
+
+.side h2 {
+  font-size: 18px;
+}
+
+.open {
+  display: inline-block;
+  padding: 3px 12px;
+  margin: 12px 0 16px 0;
+  border: 1px solid #9b6756;
+}
+
+.bar {
+  height: 8px;
+  margin: 6px 0 16px 0;
+  background-color: #0F2132;
+  border: 1px solid #5d372b;
+}
+
+.barfill {
+  width: 65%;
+  height: 100%;
+  background-color: #9b6756;
+}
+
+.menu {
+  list-style: none;
+  text-align: left;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 10px;
+  border-top: 1px solid #5d372b;
+}
+
+.menu a:hover {
+  background-color: #5d372b;
+  text-decoration: none;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+h4 {
+  margin: 18px 0 8px 0;
+}
+
+.sub {
+  margin-bottom: 16px;
+}
+
+.field {
+  float: left;
+  width: 50%;
+  padding-right: 14px;
+  margin-bottom: 14px;
+}
+
+.wide {
+  width: 100%;
+  padding-right: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 9px 10px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: white;
+  background-color: #0F2132;
+  border: 1px solid #5d372b;
+}
+
+.buttonrow {
+  clear: both;
+  padding-top: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 9px 18px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  background-color: #5d372b;
+  border: 1px solid #9b6756;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9b6756;
+}
+
+.main ul {
+  margin-left: 20px;
+}
+
+.main li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #5d372b;
+}
+
+th {
+  background-color: #5d372b;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #5d372b;
+}
