@@ -1,11 +1,265 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Job Seeker Profile</title>
+  <meta charset="UTF-8">
+  <title>Applicant Profile</title>
+  <link rel="stylesheet" href="Job-Seeker-Profile.css">
 </head>
 <body>
-    <nav></nav>
+
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="Jobs.html">Jobs</a>
+    <a href="Job-Seeker-Dashboard.html">Dashboard</a>
+    <a href="Job-Seeker-Profile.html">Profile</a>
+    <a href="Login.html" class="logout">Log out</a>
+  </nav>
+
+  <div class="container">
+
+    <div class="side card">
+      <div class="avatar">KB</div>
+      <h2>Kidus Belachew</h2>
+      <p>Frontend and Backend Developer</p>
+      <p>Addis Ababa, Ethiopia</p>
+      <p class="open">Open to Work</p>
+
+      <p>Profile strength: 65%</p>
+      <div class="bar">
+        <div class="barfill"></div>
+      </div>
+
+      <ul class="menu">
+        <li><a href="#personal">Personal details</a></li>
+        <li><a href="#summary">Professional summary</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#preferences">Job preferences</a></li>
+      </ul>
+    </div>
+
+    <div class="main">
+
+      <div class="card" id="personal">
+        <h3>Personal details</h3>
+        <p class="sub">Your contact and profile information</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" value="Kidus Belachew">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" value="kidus.belachew@example.com">
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" value="+251 91 234 5678">
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" value="Addis Ababa, Ethiopia">
+          </div>
+          <div class="field">
+            <label for="linkedin">LinkedIn profile</label>
+            <input type="text" id="linkedin" name="linkedin" value="linkedin.com/in/kidusbelachew">
+          </div>
+          <div class="field">
+            <label for="website">Portfolio website</label>
+            <input type="text" id="website" name="website" value="kidusbelachew.dev">
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Save changes</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card" id="summary">
+        <h3>Professional summary</h3>
+        <p class="sub">Introduce your background and career goals</p>
+
+        <form action="#" method="post">
+          <div class="field wide">
+            <label for="summarytext">Summary</label>
+            <textarea id="summarytext" name="summary" rows="5">Motivated frontend developer interested in building responsive, accessible, and user-friendly web applications. Familiar with HTML, CSS, Java, C++, and Python, with a strong interest in interface design and collaborative software development.</textarea>
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Save changes</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card" id="education">
+        <h3>Education</h3>
+        <p class="sub">Your academic qualifications</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="degree">Degree</label>
+            <input type="text" id="degree" name="degree" placeholder="e.g. Bachelor of Software Engineering">
+          </div>
+          <div class="field">
+            <label for="university">University</label>
+            <input type="text" id="university" name="university" placeholder="e.g. Addis Ababa University">
+          </div>
+          <div class="field">
+            <label for="startyear">Start year</label>
+            <input type="number" id="startyear" name="start_year" min="1950" max="2100" placeholder="2020">
+          </div>
+          <div class="field">
+            <label for="endyear">End year</label>
+            <input type="number" id="endyear" name="end_year" min="1950" max="2100" placeholder="2024">
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Add education</button>
+          </div>
+        </form>
+
+        <h4>Saved education</h4>
+        <ul>
+          <li><b>Bachelor of Software Engineering</b> - Harvard University (2015 - 2019)</li>
+          <li><b>Master of Data Analyst</b> - Oxford University (2020 - 2023)</li>
+        </ul>
+      </div>
+
+      <div class="card" id="experience">
+        <h3>Work experience</h3>
+        <p class="sub">Employment, internships, and relevant projects</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="jobtitle">Job title</label>
+            <input type="text" id="jobtitle" name="job_title" placeholder="e.g. Web Developer Intern">
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="e.g. TechNova">
+          </div>
+          <div class="field">
+            <label for="startdate">Start date</label>
+            <input type="date" id="startdate" name="start_date">
+          </div>
+          <div class="field">
+            <label for="enddate">End date</label>
+            <input type="date" id="enddate" name="end_date">
+          </div>
+          <div class="field wide">
+            <label for="about">What did you do?</label>
+            <textarea id="about" name="description" rows="3" placeholder="Short description of your work"></textarea>
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Add experience</button>
+          </div>
+        </form>
+
+        <p>No experience added yet. Add internships, freelance work, or projects to make your profile stronger.</p>
+      </div>
+
+      <div class="card" id="skills">
+        <h3>Skills</h3>
+        <p class="sub">Skills employers can search for</p>
+
+        <form action="#" method="post">
+          <div class="field wide">
+            <label for="skilllist">Your skills (separate with commas)</label>
+            <input type="text" id="skilllist" name="skills" value="HTML, CSS, Java, C++, Python, Git, Responsive design">
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Save skills</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card" id="preferences">
+        <h3>Job preferences</h3>
+        <p class="sub">Help us match you with suitable opportunities</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="role">Target role</label>
+            <input type="text" id="role" name="target_role" value="Frontend Developer">
+          </div>
+          <div class="field">
+            <label for="jobtype">Employment type</label>
+            <select id="jobtype" name="employment_type">
+              <option selected>Full-time</option>
+              <option>Part-time</option>
+              <option>Contract</option>
+              <option>Internship</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="preflocation">Preferred location</label>
+            <input type="text" id="preflocation" name="preferred_location" value="Addis Ababa">
+          </div>
+          <div class="field">
+            <label for="arrangement">Work arrangement</label>
+            <select id="arrangement" name="work_arrangement">
+              <option>On-site</option>
+              <option>Remote</option>
+              <option>Hybrid</option>
+              <option selected>Hybrid or remote</option>
+            </select>
+          </div>
+          <div class="buttonrow">
+            <button type="submit">Save preferences</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card" id="applications">
+        <h3>Recent applications</h3>
+        <p class="sub">Keep track of your submitted applications</p>
+
+        <table>
+          <tr>
+            <th>Position</th>
+            <th>Employer</th>
+            <th>Applied</th>
+            <th>Stage</th>
+          </tr>
+          <tr>
+            <td>Frontend Developer</td>
+            <td>TechNova</td>
+            <td>Nov 24, 2026</td>
+            <td>In review</td>
+          </tr>
+          <tr>
+            <td>Junior Web Developer</td>
+            <td>Bright Solutions</td>
+            <td>Nov 20, 2026</td>
+            <td>Shortlisted</td>
+          </tr>
+          <tr>
+            <td>UI Designer</td>
+            <td>Creative Labs</td>
+            <td>Nov 18, 2026</td>
+            <td>Submitted</td>
+          </tr>
+          <tr>
+            <td>Backend Developer</td>
+            <td>Gebeya</td>
+            <td>Nov 12, 2026</td>
+            <td>Not selected</td>
+          </tr>
+          <tr>
+            <td>Data Analyst</td>
+            <td>Insight Labs</td>
+            <td>Nov 5, 2026</td>
+            <td>Submitted</td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>Copyright 2026. All rights reserved.</p>
+    <p>Candidate portal - Demo content</p>
+  </footer>
+
 </body>
 </html>
