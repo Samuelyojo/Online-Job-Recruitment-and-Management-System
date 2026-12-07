@@ -3,9 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jobs</title>
+    <title>Find Jobs | HireHub</title>
+    <link rel="stylesheet" href="../CSS/jobs.css">
 </head>
 <body>
-    
+    <!-- Website header -->
+    <header class="site-header">
+        <a href="index.html" class="logo"><span>Hire</span><span class="logo-accent">Hub</span></a>
+        <nav class="main-nav">
+            <a href="Jobs.html" class="active">Find jobs</a>
+            <a href="Companies.html">Companies</a>
+            <a href="#">Career resources</a>
+        </nav>
+        <div class="header-actions">
+            <a href="Login.html">Log in</a>
+            <a href="Register.html" class="create-account">Create account</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Intro and job search -->
+        <section class="jobs-hero">
+            <p class="eyebrow">YOUR CAREER, YOUR NEXT CHAPTER</p>
+            <h1>Find a job where<br><span>you can thrive.</span></h1>
+            <p class="hero-description">Explore meaningful opportunities from employers ready to meet your talent.</p>
+
+            <form class="search-panel" action="Jobs.html" method="get">
+                <label>What are you looking for?
+                    <input type="text" name="keyword" placeholder="Job title, skill or company">
+                </label>
+                <label>Where?
+                    <input type="text" name="location" placeholder="City or remote">
+                </label>
+                <button type="submit">Search jobs</button>
+            </form>
+
+            <p class="trending">Trending searches:
+                <a href="#">Software developer</a>
+                <a href="#">Design</a>
+                <a href="#">Graduate jobs</a>
+            </p>
+        </section>
+
+        <!-- Job listings and filters -->
+        <section class="opportunities">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OPPORTUNITIES</p>
+                    <h2>Explore open positions</h2>
+                    <p>Find the role that fits your experience and ambitions.</p>
+                </div>
+                <label class="sort-label">Sort:
+                    <select name="sort">
+                        <option>Newest first</option>
+                        <option>Oldest first</option>
+                        <option>Salary: high to low</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="jobs-layout">
+                <aside class="filter-panel">
+                    <div class="filter-title">
+                        <h3>Filter results</h3>
+                        <a href="Jobs.html">Clear</a>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Job category</h4>
+                        <label><input type="checkbox"> Technology</label>
+                        <label><input type="checkbox"> Design</label>
+                        <label><input type="checkbox"> Business</label>
+                        <label><input type="checkbox"> Marketing</label>
+                        <label><input type="checkbox"> Finance</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Employment type</h4>
+                        <label><input type="checkbox"> Full-time</label>
+                        <label><input type="checkbox"> Part-time</label>
+                        <label><input type="checkbox"> Contract</label>
+                        <label><input type="checkbox"> Internship</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Workplace</h4>
+                        <label><input type="checkbox"> On-site</label>
+                        <label><input type="checkbox"> Hybrid</label>
+                        <label><input type="checkbox"> Remote</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Experience</h4>
+                        <label><input type="checkbox"> Entry level</label>
+                        <label><input type="checkbox"> Mid-level</label>
+                        <label><input type="checkbox"> Senior</label>
+                    </div>
+                </aside>
+
+                <div class="job-results">
+                    <p class="result-count"><strong>248 jobs</strong> Matching your search</p>
+
+                    <article class="job-card">
+                        <div class="job-card-top">
+                            <span class="company-letter">F</span>
+                            <span class="tag">New listing</span>
+                        </div>
+                        <h3>Frontend Developer</h3>
+                        <p class="company-name">TechNova Solutions</p>
+                        <div class="job-tags">
+                            <span>Full-time</span><span>Hybrid</span><span>Mid-level</span>
+                        </div>
+                        <p class="job-description">Build accessible, responsive interfaces and work closely with product and backend teams.</p>
+                        <div class="job-card-bottom">
+                            <div><strong>25,000-40,000 ETB</strong><small>Estimated monthly salary</small></div>
+                            <a class="button" href="Job-Details.html">View position</a>
+                        </div>
+                    </article>
+
+                    <article class="job-card">
+                        <div class="job-card-top">
+                            <span class="company-letter purple">C</span>
+                            <span class="tag featured">Featured</span>
+                        </div>
+                        <h3>Product &amp; UI Designer</h3>
+                        <p class="company-name">Creative Labs</p>
+                        <div class="job-tags">
+                            <span>Full-time</span><span>Contract</span><span>On-site</span>
+                        </div>
+                        <p class="job-description">Shape intuitive digital experiences through user research, prototyping, and thoughtful visual design.</p>
+                        <div class="job-card-bottom">
+                            <div><strong>Salary negotiable</strong><small>Compensation discussed at interview</small></div>
+                            <a class="button" href="Job-Details.html">View position</a>
+                        </div>
+                    </article>
+
+                    <article class="job-card">
+
+                        <div class="job-card-top">
+
+                            <span class="company-letter green">B</span>
+                            <span class="tag remote">Remote</span>
+
+                        </div>
+
+                        <h3>Junior Data Analyst</h3>
+
+                        <p class="company-name">Bright Solutions</p>
+                        
+                        <div class="job-tags">
+                            <span>Remote</span><span>Full-time</span><span>Entry level</span>
+                        </div>
+                        <p class="job-description">Turn business data into useful insights, dashboards, and clear reports for stakeholders.</p>
+                        <div class="job-card-bottom">
+                            <div><strong>20,000-45,000 ETB</strong><small>Estimated monthly salary</small></div>
+                            <a class="button" href="Job-Details.html">View position</a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2026 HireHub. All rights reserved.</span>
+        <span>Connecting people with meaningful work.</span>
+    </footer>
 </body>
 </html>
