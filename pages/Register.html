@@ -4,8 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
+    <link rel="stylesheet" href="../css/register.css">
 </head>
 <body>
+
+    <header> 
+        <div id="header-box">
+            <img src="../assets/images/logo.png" alt="logo for our web" >
+            <h3>Hirehub</h3>
+           
+
+            <a href="../index.html" class="btn btn-home">Home</a>
+            <a href="../pages/Login.html" class="btn btn-login">Log In</a>
+        </div>
+    </header>
+    
+    <main>
+        <div id="regFormBox">
+            <form action="../index.html" id="regForm">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" placeholder="Samuel">
+                
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" placeholder="yosef">
+                
+                <label for="email">E-mail addres</label>
+                <input type="email" id="email" placeholder="example001@gmail.com">
+
+                <label for="phoneNum">Phone number</label>
+                <input type="tel" id="phoneNum" placeholder="0912457896">
+
+                <label for="password">Password</label>
+                <input type="password" id="password">
+
+                <p>this part is for the Recruter</p>
+
+                <label for="compName">Company name</label>
+                <input type="text" id="compName" placeholder="Mr.Prince">
+                
+                <label for="compAddress">Company address</label>
+                <input type="text" id="compAddress" placeholder="Mexico squar">
+                
+                <label for="compWeb">Company's website</label>
+                <input type="text" id="compWeb" placeholder="compWeb.com">
+                
+                <div>
+                    <label for="employee">Employee</label>
+                    <input type="radio" name="actorType">
+                    <label for="recruter">Recruter</label>
+                    <input type="radio" name="actorType">
+                </div>
+
+                <div id="Btn-container">
+                    <button type="reset" class="myBtn">Clear</button>
+                    <button type="submit" class="myBtn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HireHub. All rights reserved.</p>
+    </footer>
     
 </body>
 </html>

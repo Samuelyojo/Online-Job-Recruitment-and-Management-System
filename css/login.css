@@ -1,0 +1,118 @@
+body{
+    background-color:  hsl(209, 54%, 13%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+#header-box{
+    background-color: hsl(209, 54%, 25%);
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    min-height: 80px;
+    gap: 2px;
+    align-items: center;
+    margin: none;
+}
+
+#header-box img{
+    width: 70px;
+    height: 70px; 
+    border-radius: 30px;
+}
+#header-box h3{
+    flex: 1.6;
+    align-self: flex-end;
+    margin-bottom: 8px;
+    color: hsl(208, 60%, 84%);
+}
+.btn {
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;    
+}
+
+.btn-registration {
+  background-color: #2563eb;       
+  color: #ffffff;
+  border: 2px solid #2563eb;
+}
+
+.btn-registration:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-home {
+  background-color: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+
+.btn-home:hover {
+  background-color: #eff6ff;    
+}
+
+
+#login-box{
+    width: fit-content;
+    height: fit-content;
+
+    padding: 15px;
+    margin: auto;
+    margin-top: 100px;
+
+    box-shadow: 2px 5px 3px 3px black;
+    background-color:hsl(209, 54%, 25%);
+    border-radius: 15px;
+    
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+}
+
+#login-box label{
+    color: hsl(208, 60%, 84%);
+}
+#login-box h2{
+    color: hsl(208, 60%, 84%);
+}
+
+input{
+    border-radius: 4px;
+    border: none;
+
+    font-size: 1.3rem;
+
+    background-color:  hsl(209, 65%, 80%);
+    color: hsl(208, 60%, 10%);
+}
+
+#loginBtn{
+    font-size: 1.4rem;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+
+    background-color:  hsl(209, 65%, 46%);
+    color: hsl(208, 60%, 84%);
+
+    cursor: pointer;
+}
+#loginBtn:hover{
+    transform: scale(1.1);
+}
+
+main{
+    flex: 1;                
+}
+footer{
+    background-color: hsl(209, 54%, 25%);
+    text-align: center;  
+    color:  hsl(208, 60%, 84%); 
+}
