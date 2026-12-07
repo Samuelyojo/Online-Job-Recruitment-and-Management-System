@@ -4,8 +4,145 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manage Applicants</title>
+    <link rel="stylesheet" href="../css/manage-applicants.css">
 </head>
 <body>
+<header class="site-header">
+        <a class="brand" href="../index.html">Jobportal</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="Employer-Dashboard.html">Dashboard</a>
+            <a href="Jobs.html">Browse Jobs</a>
+            <a href="Companies.html">Companies</a>
+            <a href="Login.html">Logout</a>
+            <a class="nav-button" href="Post-Job.html">Post a Job</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="page-intro">
+            <p class="eyebrow">Employer workspace</p>
+            <h1>Manage Applicants</h1>
+            <p>
+                Review applications for your job openings and keep track of
+                each candidate's progress.
+            </p>
+        </section>
+
+        <section class="summary-grid" aria-label="Application summary">
+            <article class="summary-card">
+                <p class="summary-number">12</p>
+                <p class="summary-label">Total applicants</p>
+            </article>
+
+            <article class="summary-card">
+                <p class="summary-number">5</p>
+                <p class="summary-label">New applications</p>
+            </article>
+
+            <article class="summary-card">
+                <p class="summary-number">3</p>
+                <p class="summary-label">Interviews</p>
+            </article>
+        </section>
+
+        <section class="applicants-section" aria-labelledby="applicants-heading">
+            <div class="section-heading">
+                <div>
+                    <h2 id="applicants-heading">Applications</h2>
+                    <p>Recent candidates who applied to your jobs.</p>
+                </div>
+
+                <label class="filter-box">
+                    <span class="visually-hidden">Filter by job title</span>
+                    <select>
+                        <option>All job openings</option>
+                        <option>Backend Developer</option>
+                        <option>Frontend Developer</option>
+                        <option>Graphics Designer</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Applicant</th>
+                            <th scope="col">Job title</th>
+                            <th scope="col">Date applied</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Abebe Taye</strong>
+                                <span class="applicant-email">abebe@example.com</span>
+                            </td>
+                            <td>Backend Developer</td>
+                            <td>Dec 2, 2026</td>
+                            <td><span class="status status-new">New</span></td>
+                            <td><a class="table-link" href="#applicant-abebe">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Al emu Tadese</strong>
+                                <span class="applicant-email">alemu@example.com</span>
+                            </td>
+                            <td>Frontend Developer</td>
+                            <td>Dec 1, 2026</td>
+                            <td><span class="status status-reviewing">Reviewing</span></td>
+                            <td><a class="table-link" href="#applicant-alemu">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Hana Bekele</strong>
+                                <span class="applicant-email">hana@example.com</span>
+                            </td>
+                            <td>Graphics Designer</td>
+                            <td>Nov 29, 2026</td>
+                            <td><span class="status status-interview">Interview</span></td>
+                            <td><a class="table-link" href="#applicant-hana">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Samuel Worku</strong>
+                                <span class="applicant-email">samuel@example.com</span>
+                            </td>
+                            <td>Backend Developer</td>
+                            <td>Nov 27, 2026</td>
+                            <td><span class="status status-new">New</span></td>
+                            <td><a class="table-link" href="#applicant-samuel">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Martha Girma</strong>
+                                <span class="applicant-email">martha@example.com</span>
+                            </td>
+                            <td>Frontend Developer</td>
+                            <td>Nov 25, 2026</td>
+                            <td><span class="status status-rejected">Rejected</span></td>
+                            <td><a class="table-link" href="#applicant-martha">Review</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="back-link">
+                <a href="Employer-Dashboard.html">Return to employer dashboard</a>
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Online Job Recruitment and Management System</p>
+    </footer>
     
 </body>
 </html>

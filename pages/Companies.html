@@ -4,8 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Companies</title>
+    <link rel="stylesheet" href="../css/companies.css">
 </head>
 <body>
-    <h1>Companie's</h1>
+    <header class="site-header">
+        <a class="brand" href="../index.html">Jobportal</a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="Jobs.html">Browse Jobs</a>
+            <a href="Companies.html" aria-current="page">Companies</a>
+            <a href="Login.html">Logout</a>
+            <a class="nav-button" href="Post-Job.html">Post a Job</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="page-intro">
+            <p class="eyebrow">Find your next workplace</p>
+            <h1>Explore Companies</h1>
+            <p>
+                Learn about employers and explore the opportunities they offer.
+            </p>
+        </section>
+
+        <section class="directory-section" aria-labelledby="directory-heading">
+            <div class="section-heading">
+                <div>
+                    <h2 id="directory-heading">Featured Companies</h2>
+                    <p>Browse companies currently listed on Jobportal.</p>
+                </div>
+
+                <label class="search-box">
+                    <span class="visually-hidden">Search companies</span>
+                    <input type="search" placeholder="Search companies">
+                </label>
+            </div>
+
+            <div class="company-grid">
+                <article class="company-card">
+                    <div class="company-mark">A</div>
+                    <p class="company-industry">Technology</p>
+                    <h3>AfriTech Solutions</h3>
+                    <p class="company-location">Addis Ababa, Ethiopia</p>
+                    <p class="company-description">
+                        Building digital tools and services for businesses
+                        across Africa.
+                    </p>
+                    <p class="open-positions">3 open positions</p>
+                    <a class="card-button" href="Jobs.html">View jobs</a>
+                </article>
+
+                <article class="company-card">
+                    <div class="company-mark">G</div>
+                    <p class="company-industry">Finance</p>
+                    <h3>Greenfield Finance</h3>
+                    <p class="company-location">Addis Ababa, Ethiopia</p>
+                    <p class="company-description">
+                        Helping people and small businesses access financial
+                        services.
+                    </p>
+                    <p class="open-positions">2 open positions</p>
+                    <a class="card-button" href="Jobs.html">View jobs</a>
+                </article>
+
+                <article class="company-card">
+                    <div class="company-mark">B</div>
+                    <p class="company-industry">Education</p>
+                    <h3>Bright Path Academy</h3>
+                    <p class="company-location">Hawassa, Ethiopia</p>
+                    <p class="company-description">
+                        Supporting learners through education and community
+                        programs.
+                    </p>
+                    <p class="open-positions">1 open position</p>
+                    <a class="card-button" href="Jobs.html">View jobs</a>
+                </article>
+
+                <article class="company-card">
+                    <div class="company-mark">S</div>
+                    <p class="company-industry">Healthcare</p>
+                    <h3>Summit Health Group</h3>
+                    <p class="company-location">Bahr Dar, Ethiopia</p>
+                    <p class="company-description">
+                        Providing health services and care to local communities.
+                    </p>
+                    <p class="open-positions">2 open positions</p>
+                    <a class="card-button" href="Jobs.html">View jobs</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Online Job Recruitment and Management System</p>
+    </footer>
 </body>
 </html>
