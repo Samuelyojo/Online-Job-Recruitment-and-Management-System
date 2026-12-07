@@ -22,14 +22,16 @@
     <main>
         <div id="login-box">
             <h2>Login</h2>
-            <form action="../index.html">
+            <form action="">
                 <label for="username">Username</label>
                 <input type="text" placeholder="user name"><br><br>
 
                 <label for="password">Password</label>
                 <input type="password"><br><br>
 
-                <button id="loginBtn">Login</button><br>
+                <button type="button" id="loginBtn" onclick="window.location.href='Admin-Dashboard.html' ">Login as admin</button><br>
+                <button type="button" id="loginBtn" onclick="window.location.href='Job-Seeker-Dashboard.html'">Login as job seeker</button><br>
+                <button type="button" id="loginBtn" onclick="window.location.href='Employer-Dashboard.html'">Login as employer</button><br>
                 
             </form>
         </div>
