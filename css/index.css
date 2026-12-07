@@ -1,5 +1,9 @@
 body{
     margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     background-color:  hsl(209, 54%, 13%);
 }
 #header-box{
@@ -69,6 +73,10 @@ body{
     padding: 7px;
     margin: 5px;
     flex: auto;
+    cursor: pointer;
+}
+.jobs:hover{
+    transform: scale(1.05);
 }
 #first img{
     width: 200px;
@@ -159,4 +167,13 @@ body{
 
 .btn-login:hover {
   background-color: #eff6ff;    
+}
+
+main{
+    flex: 1;                
+}
+footer{
+    background-color: hsl(209, 54%, 25%);
+    text-align: center;  
+    color:  hsl(208, 60%, 84%); 
 }
