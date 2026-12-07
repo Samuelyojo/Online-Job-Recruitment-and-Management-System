@@ -4,8 +4,99 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Post Job</title>
+    <link rel="stylesheet" href="../css/employer-dashboard.css">
 </head>
 <body>
-    
+    <nav>
+        <h3>Hire<i class="Hub">Hub</i></h3>
+        <a href="../index.html">Home</a>
+        <a href="Jobs.html">Browse Jobs</a>
+        <a href="Companies.html">Companies</a>
+        <a href="../index.html">Logout</a>
+        <a href="Employer-Dashboard.html">Dashboard</a>
+    </nav>
+    <main class="Post-Job-Main">
+        <div class="Job-Description">
+            <h2>Create New Job Opening</h2>
+            <form action="" class="Job-Form">
+                <div class="Form-row">
+                    <label for="Job-Title">Job Title: </label>
+                    <input type="text" id="Job-Title" class="inputs1">
+                </div>
+                <div class="Form-row">
+                <label for="Type">Job Type:</label>
+                    <select name="Type" id="Type" class="inputs2">
+                        <option value="Part-time">Part Time</option>
+                        <option value="Full-time">Full Time</option>
+                        <option value="Remote">Remote</option>
+                        <option value="Internship">Internship</option>
+                    </select> 
+                </div>  
+                <div class="Form-row">         
+                    <label for="Application-Deadline">Application Deadline: </label>
+                    <input type="date" id="Application-Deadline" class="inputs3">
+                </div>
+                <div class="Form-row">
+                    <label for="Education-level">Education level: </label>
+                    <select name="Education-level" id="Education-level" class="inputs4">
+                        <option value="High-school">High school</option>
+                        <option value="Diploma">Diploma</option>
+                        <option value="Bachelor's-Degree">Bachelor's Degree</option>
+                        <option value="Master's Degree">Master's Degree</option>
+                    </select> 
+                </div>
+                <div class="Form-row">
+                    <label for="Salary">Salary: </label>
+                    <input type="number" id="Salary" class="inputs5">
+                </div>
+                <div class="Form-row">
+                    <label for="location">Location: </label>
+                    <input type="text" id="location" class="inputs6">
+                </div>
+                <div class="Form-row">
+                    <label for="Job-Description">Job Description</label>
+                    <textarea id="Job-Description" class="inputs7"></textarea>
+                </div>
+                <div class="Form-row">
+                    <button type="reset" class="button">Clear</button>
+                    <button type="submit" class="button Post-Job-Button">Post Job</button>
+                </div>
+            </form>
+        </div>
+        <div class="Edit-Job-Card">
+            <h2>Edit Job Opening</h2>
+            <table class="Edit-Job-Table">
+                <tr>
+                    <th>Job Title</th>
+                    <th>Type and Location</th>
+                    <th>Applicants</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>Backend-Developer</td>
+                    <td>Addis Ababa. Full-time</td>
+                    <td>12 Applicants</td>
+                    <td>Active</td>
+                    <td><a href="">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>Frontend-Developer</td>
+                    <td>Addis Ababa. Full-time</td>
+                    <td>12 Applicants</td>
+                    <td>Active</td>
+                    <td><a href="">Edit</a></td>
+                </tr>
+                <tr>
+                    <td>Graphics-Designer</td>
+                    <td>Addis Ababa. Remote</td>
+                    <td>20 Applicants</td>
+                    <td>Closed</td>
+                    <td><a href="">Edit</a></td>
+                </tr>
+            </table>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 Online Job Recruitment and Management System</p></footer>
 </body>
 </html>

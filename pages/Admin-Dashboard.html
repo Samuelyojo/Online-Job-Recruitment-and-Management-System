@@ -3,9 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard</title>
+    <title>Admin Dashboard | HireHub</title>
+    <link rel="stylesheet" href="../CSS/admin-dashboard.css">
 </head>
 <body>
-    
+
+    <header class="site-header">
+        <div class="header-content">
+            <h2 class="logo">Hire<span>Hub</span></h2>
+
+            <nav>
+                <a href="Admin-Dashboard.html" class="active">Dashboard</a>
+                <a href="Companies.html">Companies</a>
+            </nav>
+
+            <a href="Login.html" class="logout">Log out</a>
+        </div>
+    </header>
+
+    <main class="admin-container">
+
+        <div class="page-heading">
+            <h1>Admin Dashboard</h1>
+            <p>Welcome back. Here is an overview of HireHub.</p>
+        </div>
+
+        <!-- Dashboard Summary -->
+
+        <section class="dashboard-summary">
+
+            <div class="summary-box">
+                <h3>Total Users</h3>
+                <p>1,250</p>
+                <small>Registered users</small>
+            </div>
+
+            <div class="summary-box">
+                <h3>Companies</h3>
+                <p>85</p>
+                <small>Registered companies</small>
+            </div>
+
+            <div class="summary-box">
+                <h3>Posted Jobs</h3>
+                <p>320</p>
+                <small>Available job posts</small>
+            </div>
+
+            <div class="summary-box">
+                <h3>Pending Requests</h3>
+                <p>12</p>
+                <small>Waiting for approval</small>
+            </div>
+
+        </section>
+
+        <!-- Management and Activities -->
+
+        <section class="dashboard-middle">
+
+            <div class="management">
+                <h2>Management</h2>
+                <p>Manage the main parts of the platform.</p>
+
+                <div class="management-links">
+                    <a href="#">Manage Users</a>
+                    <a href="#">Manage Companies</a>
+                    <a href="#">Manage Jobs</a>
+                    <a href="#">Job Categories</a>
+                    <a href="#">View Reports</a>
+                </div>
+            </div>
+
+            <div class="recent-activities">
+                <h2>Recent Activities</h2>
+
+                <div class="activity">
+                    <p>A new company registered.</p>
+                    <small>Today</small>
+                </div>
+
+                <div class="activity">
+                    <p>A new job was posted.</p>
+                    <small>Yesterday</small>
+                </div>
+
+                <div class="activity">
+                    <p>A user created an account.</p>
+                    <small>2 days ago</small>
+                </div>
+
+                <div class="activity">
+                    <p>A company updated its profile.</p>
+                    <small>3 days ago</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Company Verification Table -->
+
+        <section class="company-requests">
+            <h2>Company Verification Requests</h2>
+            <p>Review companies that have requested verification.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company Name</th>
+                        <th>Email</th>
+                        <th>Date Registered</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>ABC Technology</td>
+                        <td>abc@gmail.com</td>
+                        <td>Dec 04, 2026</td>
+                        <td>Pending</td>
+                        <td><a href="#">Review</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Bright Marketing</td>
+                        <td>bright@gmail.com</td>
+                        <td>Dec 03, 2026</td>
+                        <td>Pending</td>
+                        <td><a href="#">Review</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Creative Solutions</td>
+                        <td>creative@gmail.com</td>
+                        <td>Dec 02, 2026</td>
+                        <td>Approved</td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HireHub. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>

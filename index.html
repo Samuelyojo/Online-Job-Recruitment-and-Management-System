@@ -6,49 +6,92 @@
     <title>Online Job Recruitment & Management System</title>
     <link rel="stylesheet" href="css/index.css">
 </head>
-<body style="background-color: hsl(240, 32%, 64%);">
+<body>
    
     <header> 
-        <div id="header-box" style="background-color:rgb(127, 197, 255);">
-            <img src="images/logo.png" alt="logo for our web" >
-            <h3>Job matcher</h3>
+        <div id="header-box">
+            <img src="../assets/images/logo.png" alt="logo for our web" >
+            <h3 class="text-part">Hirehub</h3>
 
             <div id="my-links">
                 <a href="">Home</a>
-                <a href="">Jobs</a>
-                <a href="">About us</a>
+                <a href="pages/Jobs.html">Browse Jobs</a>
+                <a href="#second">About us</a>
             </div>
             
 
-            <button>Sign_in</button>
-            <button>Sign_up</button>
+            <a href="./pages/Register.html" class="btn btn-registration">Register Now</a>
+            <a href="./pages/Login.html" class="btn btn-login">Log In</a>
         </div>
     </header>
 
-    <div id="first" style="background-color: hsl(240, 54%, 53%);">
-        <h1>Welcome to our webPage</h1>
-        <input type="text" placeholder="Search for a job">
-    </div>
+    <main>
+            <div id="first">
+                <h1 class="text-part">Welcome to our webPage</h1>
+                <input type="text" placeholder="Search for a job">
+                <br>
+                <div id="feathered">
 
-    <div id="second" style="background-color: hsl(240, 33%, 44%);">
-        <h2>Who are we?</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, labore?</p>
+                
+                    <div class="jobs">
+                        <img src="../assets/images/worker.png"      alt="descriptive image about the job">
+                        <p class="text-part">Description about the job</p>
+                    </div>
+
+                    <div class="jobs">
+                        <img src="../assets/images/worker.png"  alt="descriptive image about the job">
+                        <p class="text-part">Description about the job</p>
+                    </div>
+
+                    <div class="jobs">
+                        <img src="../assets/images/worker.png"  alt="descriptive image about the job">
+                        <p class="text-part">Description about the job</p>
+                    </div>
+
+                    <div class="jobs">
+                        <img src="../assets/images/worker.png"  alt="descriptive image about the job">
+                        <p class="text-part">Description about the job</p>
+                    </div>
+
+                </div>
+            </div>
+
+        <div id="second">
+            
+            <div class="descrption">
+                <div class="text-part">
+                    <h2>Who are we?</h2>
+                    <p>We are students tring to recreate an online job recrutment web-app.<br> Lorem ipsum dolor sit amet consectetur.</p>    
+                </div>
+                <img src="../assets/images/worker.png"  alt="Some image that describe this platform">
+            </div>
         
-        <h2>What feature do we provide?</h2>
-        <p>Lorem ipsum dolor sit amet. ipsum dolor sit amet consectetur.</p>
+            <div class="descrption">
+                <img src="../assets/images/worker.png"  alt="Some image that describe this platform">
+                
+                <div class="text-part">
+                    <h2>What feature do we provide?</h2>
+                    <p>We provide a platform for both the job seeker and employer <br>that satisfy thire need and the basics. Lorem ipsum dolor sit amet. ipsum dolor sit amet consectetur.</p> 
+                </div> 
+            </div>
+        
+        </div>
 
-        <h2>What feature do we provide?</h2>
-        <p>Lorem ipsum dolor sit amet. ipsum dolor sit amet consectetur.</p>
 
-    </div>
+        <div id="auth-container">
+            <div id="content">
+                <p id="text">New here? Create an employer account to get started.</p>
+                <div id="mylinks">
+                    <a href="./pages/Register.html" class="btn btn-registration">Register Now</a>
+                    <a href="./pages/Login.html" class="btn btn-login">Log In</a>
+                </div>
+            </div>
+        </div>
+    </main>
 
-    <div id="threed">
-        <h2>Lorem ipsum dolor sit.</h2>
-        <label for="username">Username</label>
-        <input type="text" id="username"><br><br>
-        <label for="password">Password</label>
-        <input type="password" id="password">
-    </div>
+    <footer>
+        <p>&copy; 2026 HireHub. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
