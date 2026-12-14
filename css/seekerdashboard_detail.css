@@ -1,5 +1,5 @@
 body{
-    background-color: #0e0e16;
+    background-color: #0F2132;
     font-family: sans-serif;
     max-width: 1100px;
     margin: auto;
@@ -53,7 +53,7 @@ h1{
     display: flex;
     gap: 16px;
     padding: 20px;
-    background-color: #0d1d2c;
+    background-color: #05111d;
     border: 1px solid #5d372b;
     border-radius: 15px;
     /* border: 3px solid red; */
@@ -73,7 +73,8 @@ h1{
     color: rgb(156, 163, 175);
 }
 .stat_card:hover{
-    background-color: rgb(4, 42, 255);
+    /* background-color: rgb(4, 42, 255); */
+    background-color: #9b6756;
     border-color: #3b82f6;
 }
 
@@ -107,7 +108,7 @@ h1{
 }
 .app_table td{
     padding: 14px 20px;
-    background-color: #0d1d2c;
+    background-color: #05111d;
     border-bottom: 1px solid #5d372b;
 }
 tr:hover td{
@@ -115,7 +116,7 @@ tr:hover td{
 }
 
 .view_link{
-    color: #9b6756;
+    color: rgb(18, 66, 105);
     text-decoration: none;
 }
 
@@ -123,7 +124,7 @@ tr:hover td{
 .footer{
     margin-top: 50px;
     padding: 20px;
-    background-color: rgb(14, 14, 22);
+    background-color: #0F2132;
     border-top: 1px solid #5d372b;
     text-align: center;
     color: white;
@@ -146,12 +147,13 @@ tr:hover td{
     flex-direction: column;
     gap: 6px;
     padding: 20px;
-    background-color: #0d1d2c;
+    background-color: #05111d;
     border: 1px solid #5d372b;
     border-radius: 10px;
 }
 .job_card:hover{
-    background-color: rgb(4, 42, 255);
+    /* background-color: rgb(4, 42, 255); */
+    background-color: #9b6756;
     border-color: #3b82f6;
 }
 .job_title{
@@ -180,9 +182,10 @@ tr:hover td{
 }
 
 .nav_item:hover{
-    color: #9b6756;
+    color: #d14617;
 }
 .view_link:hover{
+    color: #d14617;
     text-decoration: underline;
 }
 
@@ -194,7 +197,7 @@ tr:hover td{
 .activity_list{
     margin: 0px;
     padding: 0px;
-    background-color: #0d1d2c;
+    background-color: #05111d;
     border: 1px solid #5d372b;
     border-radius: 15px;
 }
@@ -260,6 +263,7 @@ tr:hover td{
 }
 .btn_apply:hover{
     background-color: rgb(37, 99, 235);
+    cursor: pointer;
 }
 .btn_save{
     padding: 12px;
@@ -271,6 +275,7 @@ tr:hover td{
 }
 .btn_save:hover{
     border-color: rgb(59, 130, 246);
+    cursor: pointer;
 }
 
 .job_block{

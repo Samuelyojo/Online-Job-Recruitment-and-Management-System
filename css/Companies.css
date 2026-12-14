@@ -13,7 +13,7 @@ body {
     min-height: 72px;
     margin: 8px;
     padding: 14px 28px;
-    background-color: #f4e4d5;
+    background-color: #0F2132;
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -22,10 +22,13 @@ body {
 }
 
 .brand {
-    color: #332116;
+    color: #422716;
     font-size: 1.45rem;
     font-weight: bold;
     text-decoration: none;
+}
+.brand:hover{
+    color: #7a3205;
 }
 
 .main-nav {
@@ -42,7 +45,7 @@ body {
 
 .main-nav a:hover,
 .main-nav a[aria-current="page"] {
-    color: #3d2114;
+    color: #d14617;
     text-decoration: underline;
 }
 
@@ -54,9 +57,6 @@ body {
     text-decoration: none;
 }
 
-.main-nav .nav-button:hover {
-    background-color: #713e2b;
-}
 
 .page-content {
     width: min(1100px, calc(100% - 40px));
@@ -66,7 +66,7 @@ body {
 .page-intro,
 .directory-section {
     padding: 28px;
-    background-color: #f4e4d5;
+    background-color: #05111d;
     border-radius: 10px;
 }
 
@@ -192,7 +192,7 @@ p {
 }
 
 .card-button:hover {
-    background-color: #713e2b;
+    background-color: #d14617;
 }
 
 .site-footer {

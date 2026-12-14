@@ -6,16 +6,16 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #faf7f3;
-    color: #332116;
+    background-color: #0F2132;
+    color: white;
 }
 
 /* Header */
 
 .site-header {
-    background-color: white;
+    background-color: #0F2132;
     padding: 18px 6%;
-    border-bottom: 1px solid #ddcbbd;
+    border-bottom: 1px solid #5d372b;
 }
 
 .header-content {
@@ -39,9 +39,11 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #332116;
+    color: #6e3714;
 }
-
+nav a:hover{
+    color: #d14617;
+}
 nav .active {
     color: #9b6747;
     font-weight: bold;
@@ -53,6 +55,9 @@ nav .active {
     background-color: #332116;
     padding: 10px 18px;
     border-radius: 4px;
+}
+.logout:hover{
+    background-color: #d14617;
 }
 
 /* Main Dashboard */
@@ -79,11 +84,14 @@ nav .active {
 }
 
 .summary-box {
-    background-color: white;
-    border: 1px solid #e3d7cc;
+    background-color: #05111d;
+    border: 1px solid #5d372b;
     padding: 22px;
     border-radius: 6px;
     flex: 1;
+}
+.summary-box:hover{
+    background-color: #f1825d;
 }
 
 .summary-box h3 {
@@ -111,8 +119,8 @@ nav .active {
 }
 
 .management, .recent-activities {
-    background-color: white;
-    border: 1px solid #e3d7cc;
+    background-color: #05111d;
+    border: 1px solid #5d372b;
     border-radius: 6px;
     padding: 22px;
 }
@@ -138,15 +146,18 @@ nav .active {
     display: block;
     padding: 13px;
     margin-bottom: 9px;
-    background-color: #f5eee6;
-    color: #332116;
+    background-color: #0F2132;
+    color: #9b6747;
     text-decoration: none;
     border-radius: 4px;
+}
+.management-links a:hover{
+    color: #d14617;
 }
 
 .activity {
     padding: 15px 0;
-    border-bottom: 1px solid #eee2d5;
+    border-bottom: 1px solid #5d372b;
 }
 
 .activity small {
@@ -158,9 +169,9 @@ nav .active {
 /* Verification Table */
 
 .company-requests {
-    background-color: white;
+    background-color: #05111d;
     padding: 22px;
-    border: 1px solid #e3d7cc;
+    border: 1px solid #5d372b;
     border-radius: 6px;
     margin-bottom: 30px;
 }
@@ -182,23 +193,29 @@ table {
 
 th, td {
     padding: 15px 12px;
-    border-bottom: 1px solid #eee2d5;
+    border-bottom: 1px solid #5d372b;
 }
 
 th {
-    background-color: #f5eee6;
+    background-color: #05111d;
 }
 
 td a {
     color: #9b6747;
     text-decoration: none;
     font-weight: bold;
+}td a:hover{
+    color: #d14617;
 }
+tr:hover td{
+    background-color: #cc613d; 
+}
+
 
 /* Footer */
 
 footer {
-    background-color: #332116;
+    background-color: #0F2132;
     color: white;
     text-align: center;
     padding: 22px;

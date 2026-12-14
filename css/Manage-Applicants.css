@@ -4,8 +4,8 @@
 
 body {
     margin: 0;
-    background-color: #2b190e;
-    color: #332116;
+    background-color: #0F2132;
+    color: white;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -13,7 +13,7 @@ body {
     min-height: 72px;
     margin: 8px;
     padding: 14px 28px;
-    background-color: #f4e4d5;
+    background-color: #0F2132;
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -22,7 +22,7 @@ body {
 }
 
 .brand {
-    color: #332116;
+    color: #632d0b;
     font-size: 1.45rem;
     font-weight: bold;
     text-decoration: none;
@@ -41,7 +41,7 @@ body {
 }
 
 .main-nav a:hover {
-    color: #3d2114;
+    color: #d14617;
     text-decoration: underline;
 }
 
@@ -65,7 +65,8 @@ body {
 .page-intro,
 .applicants-section {
     padding: 28px;
-    background-color: #f4e4d5;
+    background-color: #05111d;
+    border: 1px solid #5d372b;
     border-radius: 10px;
 }
 
@@ -110,8 +111,12 @@ p {
 
 .summary-card {
     padding: 18px 20px;
-    background-color: #f4e4d5;
+    background-color: #05111d;
     border-radius: 9px;
+    border: 1px solid #5d372b;
+}
+.summary-card:hover{
+    background-color: #fc6a39;
 }
 
 .summary-number {
@@ -144,7 +149,7 @@ p {
     min-width: 190px;
     padding: 10px 12px;
     background-color: #fff8f1;
-    border: 1px solid #c9ad98;
+    border: 1px solid #5d372b;
     border-radius: 6px;
     color: #332116;
     font-size: 0.95rem;
@@ -157,18 +162,18 @@ p {
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #fff8f1;
+    background-color: #05111d;
     text-align: left;
 }
 
 thead {
-    background-color: #e8d1bd;
+    background-color: #05111d;
 }
 
 th,
 td {
     padding: 14px 12px;
-    border-bottom: 1px solid #dfc8b5;
+    border-bottom: 1px solid #5d372b;
     vertical-align: middle;
 }
 
@@ -189,7 +194,10 @@ td strong,
 
 td strong {
     margin-bottom: 4px;
-    color: #332116;
+    color: white;
+}
+tr:hover td{
+    background-color: #fc6a39;
 }
 
 .applicant-email {

@@ -6,8 +6,8 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #2b190e;
-    color: #332116;
+    background: #0F2132;
+    color: white;
     line-height: 1.5;
 }
 
@@ -20,8 +20,8 @@ a {
 .site-header {
     min-height: 62px;
     padding: 10px 4%;
-    border-bottom: 1px solid #ddcbbd;
-    background: #f5e6d8;
+    border-bottom: 1px solid #5d372b;
+    background: #0F2132;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -31,7 +31,7 @@ a {
 .logo {
     font-size: 23px;
     font-weight: bold;
-    color: #332116;
+    color: #422716;
 }
 
 .logo-accent {
@@ -43,7 +43,7 @@ a {
     align-items: center;
     gap: 25px;
     font-size: 13px;
-    color: #705b4d;
+    color: white;
 }
 
 .main-nav a {
@@ -51,7 +51,7 @@ a {
 }
 
 .main-nav a.active {
-    color: #332116;
+    color: white;
     border-bottom: 2px solid #9b6747;
 }
 
@@ -66,17 +66,20 @@ a {
 .create-account,
 .search-panel button,
 .button {
-    background: #8b5038;
+    background: #0F2132;
     color: #fffaf5;
     border: 0;
     border-radius: 6px;
     padding: 10px 14px;
     display: inline-block;
 }
+button:hover{
+    color: #d14617;
+}
 
 /* Hero and search */
 .jobs-hero {
-    background: #f5e6d8;
+    background: #05111d;
     padding: 36px 4% 28px;
 }
 
@@ -100,15 +103,15 @@ a {
 }
 
 .hero-description {
-    color: #78685e;
+    color: white;
     font-size: 13px;
     margin: 0 0 20px;
 }
 
 .search-panel {
     max-width: 780px;
-    background: #fffaf5;
-    border: 1px solid #e3d2c4;
+    background: #0F2132;
+    border: 1px solid #5d372b;
     border-radius: 8px;
     padding: 12px;
     display: flex;
@@ -128,7 +131,7 @@ a {
     width: 100%;
     margin-top: 6px;
     padding: 10px;
-    border: 1px solid #ddcbbd;
+    border: 1px solid #5d372b;
     border-radius: 5px;
     background: white;
 }
@@ -152,7 +155,7 @@ a {
 
 /* Job results section */
 .opportunities {
-    background: #f7eee6;
+    background: #0F2132;
     padding: 30px 4% 38px;
 }
 
@@ -183,7 +186,7 @@ a {
 .sort-label select {
     margin-left: 6px;
     padding: 8px;
-    border: 1px solid #ddcbbd;
+    border: 1px solid #5d372b;
     border-radius: 5px;
     background: #fffaf5;
 }
@@ -198,8 +201,8 @@ a {
 /* Filters */
 .filter-panel,
 .job-card {
-    background: #fffaf5;
-    border: 1px solid #e3d2c4;
+    background: #05111d;
+    border: 1px solid #5d372b;
     border-radius: 8px;
 }
 
@@ -211,7 +214,7 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #e3d2c4;
+    border-bottom: 1px solid #5d372b;
     padding-bottom: 10px;
 }
 
@@ -227,7 +230,7 @@ a {
 
 .filter-group {
     padding: 13px 0;
-    border-bottom: 1px solid #e3d2c4;
+    border-bottom: 1px solid #5d372b;
 }
 
 .filter-group:last-child {
@@ -392,7 +395,7 @@ a {
 
 /* Footer */
 .site-footer {
-    background: #f5e6d8;
+    background: #0F2132;
     color: #78685e;
     padding: 15px 4%;
     display: flex;
@@ -440,4 +443,7 @@ a {
         flex-direction: column;
         gap: 6px;
     }
+}
+a:hover{
+    color: #d14617;
 }
