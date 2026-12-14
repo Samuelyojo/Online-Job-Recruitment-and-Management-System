@@ -239,3 +239,88 @@ p {
         width: 100%;
     }
 }
+
+:root {
+    --theme-page: #f7f1e8;
+    --theme-surface: #fffaf3;
+    --theme-soft: #efe2d4;
+    --theme-text: #35251d;
+    --theme-muted: #756357;
+    --theme-accent: #8b5038;
+    --theme-accent-hover: #713e2b;
+    --theme-border: #ddcbbd;
+}
+
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+.site-header,
+.page-intro,
+.directory-section,
+.company-card {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+}
+
+.brand,
+.page-intro h1,
+.section-heading h2,
+.company-card h3 {
+    color: var(--theme-text);
+}
+
+.main-nav a,
+.page-intro > p:last-child,
+.section-heading p,
+.company-location,
+.company-description,
+.open-positions,
+.site-footer {
+    color: var(--theme-muted);
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"],
+.company-industry,
+.eyebrow {
+    color: var(--theme-accent);
+}
+
+.main-nav .nav-button,
+.card-button,
+.company-mark {
+    background-color: var(--theme-accent);
+}
+
+.main-nav .nav-button:hover,
+.card-button:hover {
+    background-color: var(--theme-accent-hover);
+}
+
+.search-box input {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+    color: var(--theme-text);
+}
+
+.site-header {
+    min-height: 72px;
+    margin: 0;
+    padding: 12px 28px;
+    border-radius: 0 0 10px 10px;
+}
+
+.brand {
+    font-size: 25px;
+}
+
+.main-nav {
+    gap: 20px;
+}
+
+.main-nav .nav-button {
+    padding: 10px 18px;
+    border-radius: 8px;
+}

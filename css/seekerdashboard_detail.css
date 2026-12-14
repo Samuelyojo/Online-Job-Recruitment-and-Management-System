@@ -337,3 +337,147 @@ tr:hover td{
     color: white;
     text-align: right;
 }
+
+:root {
+    --theme-page: #f7f1e8;
+    --theme-surface: #fffaf3;
+    --theme-soft: #efe2d4;
+    --theme-text: #35251d;
+    --theme-muted: #756357;
+    --theme-accent: #8b5038;
+    --theme-accent-hover: #713e2b;
+    --theme-border: #ddcbbd;
+}
+
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+.nav_sec,
+.stat_card,
+.job_card,
+.activity_list,
+.job_header,
+.overview_card {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+}
+
+.nav_sec {
+    border-bottom-color: var(--theme-border);
+}
+
+.nav_item,
+h1,
+.stat_number,
+.section_title,
+.app_table,
+.job_title,
+.job_salary,
+.activity_text strong,
+.job_header_title,
+.job_header_company,
+.overview_title,
+.overview_value {
+    color: var(--theme-text);
+}
+
+.stat_label,
+.app_table th,
+.job_company,
+.job_type,
+.activity_text,
+.activity_time,
+.job_header_meta,
+.job_text,
+.job_list,
+.overview_text,
+.overview_label {
+    color: var(--theme-muted);
+}
+
+.stat_card:hover,
+.job_card:hover,
+.app_table th,
+.app_table td,
+.activity_item,
+.skill_tag {
+    background-color: var(--theme-soft);
+    border-color: var(--theme-border);
+}
+
+.view_link,
+.nav_item:hover {
+    color: var(--theme-accent);
+}
+
+.skill_tag {
+    color: var(--theme-accent);
+}
+
+.btn_apply,
+.btn_save {
+    background-color: var(--theme-accent);
+    border-color: var(--theme-accent);
+    color: var(--theme-surface);
+}
+
+.btn_apply:hover,
+.btn_save:hover {
+    background-color: var(--theme-accent-hover);
+    border-color: var(--theme-accent-hover);
+}
+
+.footer {
+    background-color: var(--theme-soft);
+    border-color: var(--theme-border);
+    color: var(--theme-muted);
+}
+
+.nav_sec {
+    min-height: 72px;
+    margin: 0 auto 15px;
+    padding: 8px 20px;
+    border-radius: 0 0 10px 10px;
+    background-color: var(--theme-surface);
+}
+
+.nav_sec nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+}
+
+.nav_item {
+    padding: 10px 0;
+    color: var(--theme-text);
+}
+
+.nav_item:last-child {
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: var(--theme-accent);
+    color: var(--theme-surface);
+}
+
+.nav_item:hover {
+    color: var(--theme-accent-hover);
+}
+
+.nav_item:last-child:hover {
+    color: var(--theme-surface);
+}
+
+@media (max-width: 600px) {
+    .nav_sec {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav_sec nav {
+        justify-content: space-between;
+    }
+}

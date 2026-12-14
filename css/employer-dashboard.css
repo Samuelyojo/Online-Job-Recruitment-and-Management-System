@@ -257,3 +257,152 @@ footer{
     display: flex;
     justify-content: center;
 }
+
+:root {
+    --theme-page: #f7f1e8;
+    --theme-surface: #fffaf3;
+    --theme-soft: #efe2d4;
+    --theme-text: #35251d;
+    --theme-muted: #756357;
+    --theme-accent: #8b5038;
+    --theme-accent-hover: #713e2b;
+    --theme-border: #ddcbbd;
+}
+
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+nav,
+.Welcome-card,
+.Information-card,
+.Manage-Job-Openings,
+.Manage-Upcoming-Interviews,
+.Job-Description,
+.Edit-Job-Card,
+.button {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+}
+
+nav a,
+.Welcome-card,
+.Information-card,
+.Job-Description,
+.Edit-Job-Card,
+footer {
+    color: var(--theme-text);
+}
+
+.Welcome-card {
+    background-image: none;
+}
+
+.Welcome-card a,
+.Information-card p,
+.Edit-Job-Card a,
+.Management-section a {
+    color: var(--theme-accent);
+}
+
+.nav-button,
+nav a:last-child,
+.button {
+    background-color: var(--theme-accent);
+    color: var(--theme-surface);
+}
+
+nav a:hover,
+.Welcome-card a:hover,
+.Management-section a:hover,
+.Edit-Job-Card a:hover {
+    color: var(--theme-accent-hover);
+}
+
+nav a:last-child:hover,
+.button:hover {
+    background-color: var(--theme-accent-hover);
+    color: var(--theme-surface);
+}
+
+.Information-card:hover,
+.Manage-Upcoming-Interviews p,
+.Edit-Job-Table tr,
+.Edit-Job-Table th,
+.Edit-Job-Table td {
+    background-color: var(--theme-soft);
+    border-color: var(--theme-border);
+}
+
+.Hub {
+    color: var(--theme-accent);
+}
+
+input,
+select,
+textarea,
+.inputs1,
+.inputs2,
+.inputs3,
+.inputs4,
+.inputs5,
+.inputs6,
+.inputs7 {
+    background-color: var(--theme-surface);
+    border-color: var(--theme-border);
+    color: var(--theme-text);
+}
+
+nav {
+    min-height: 72px;
+    margin: 0 0 8px;
+    padding: 12px 28px;
+    border-radius: 0 0 10px 10px;
+    background-color: var(--theme-surface);
+    border-bottom-color: var(--theme-border);
+}
+
+nav h3 {
+    flex: none;
+    margin: 0 auto 0 0;
+    font-size: 25px;
+}
+
+nav a {
+    padding: 10px 0;
+    color: var(--theme-text);
+}
+
+nav a:last-child {
+    margin-left: 4px;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+nav a:hover,
+nav a:active {
+    color: var(--theme-accent-hover);
+}
+
+nav a:last-child:hover {
+    padding: 10px 18px;
+    color: var(--theme-surface);
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 18px;
+    }
+
+    nav h3 {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    nav a:last-child {
+        margin-left: auto;
+    }
+}

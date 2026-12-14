@@ -116,3 +116,93 @@ footer{
     text-align: center;  
     color:  hsl(208, 60%, 84%); 
 }
+
+:root {
+    --theme-page: #f7f1e8;
+    --theme-surface: #fffaf3;
+    --theme-soft: #efe2d4;
+    --theme-text: #35251d;
+    --theme-muted: #756357;
+    --theme-accent: #8b5038;
+    --theme-accent-hover: #713e2b;
+    --theme-border: #ddcbbd;
+}
+
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+#header-box,
+#login-box,
+footer {
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+}
+
+#header-box h3,
+#login-box label,
+#login-box h2 {
+    color: var(--theme-text);
+}
+
+.btn-registration,
+.btn-home,
+#loginBtn {
+    background-color: var(--theme-accent);
+    border-color: var(--theme-accent);
+    color: var(--theme-surface);
+}
+
+.btn-registration:hover,
+.btn-home:hover,
+#loginBtn:hover {
+    background-color: var(--theme-accent-hover);
+    border-color: var(--theme-accent-hover);
+}
+
+#login-box {
+    box-shadow: 2px 5px 12px rgba(53, 37, 29, 0.16);
+}
+
+input {
+    background-color: var(--theme-surface);
+    border: 1px solid var(--theme-border);
+    color: var(--theme-text);
+}
+
+#header-box {
+    min-height: 72px;
+    height: auto;
+    margin-bottom: 0;
+    padding: 10px 40px 10px 28px;
+    gap: 20px;
+}
+
+#header-box img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+}
+
+#header-box h3 {
+    flex: none;
+    align-self: center;
+    margin: 0;
+    font-size: 25px;
+}
+
+#header-box > a:first-of-type {
+    margin-left: auto;
+}
+
+#header-box > .btn {
+    padding: 10px 18px;
+}
+
+@media (max-width: 600px) {
+    #header-box {
+        flex-wrap: wrap;
+        padding: 10px 18px;
+    }
+}

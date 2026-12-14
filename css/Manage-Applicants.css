@@ -284,3 +284,112 @@ td strong {
         padding: 20px;
     }
 }
+
+:root {
+    --theme-page: #f7f1e8;
+    --theme-surface: #fffaf3;
+    --theme-soft: #efe2d4;
+    --theme-text: #35251d;
+    --theme-muted: #756357;
+    --theme-accent: #8b5038;
+    --theme-accent-hover: #713e2b;
+    --theme-border: #ddcbbd;
+}
+
+body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+.site-header,
+.page-intro,
+.applicants-section,
+.summary-card,
+table {
+    background-color: var(--theme-surface);
+}
+
+.site-header,
+th,
+td {
+    border-color: var(--theme-border);
+}
+
+.brand,
+.page-intro h1,
+.section-heading h2,
+td strong {
+    color: var(--theme-text);
+}
+
+.main-nav a,
+.page-intro > p:last-child,
+.section-heading p,
+.summary-label,
+td,
+.applicant-email,
+.site-footer {
+    color: var(--theme-muted);
+}
+
+.main-nav a:hover,
+.eyebrow,
+.summary-number,
+.table-link,
+.back-link a {
+    color: var(--theme-accent);
+}
+
+.main-nav .nav-button,
+.filter-box select {
+    background-color: var(--theme-accent);
+    color: var(--theme-surface);
+}
+
+.main-nav .nav-button:hover {
+    background-color: var(--theme-accent-hover);
+}
+
+.filter-box select {
+    border-color: var(--theme-border);
+}
+
+thead {
+    background-color: var(--theme-soft);
+}
+
+th {
+    color: var(--theme-text);
+}
+
+td {
+    border-color: var(--theme-border);
+}
+
+.status-new,
+.status-reviewing,
+.status-interview,
+.status-rejected {
+    background-color: var(--theme-soft);
+    color: var(--theme-accent-hover);
+}
+
+.site-header {
+    min-height: 72px;
+    margin: 0;
+    padding: 12px 28px;
+    border-radius: 0 0 10px 10px;
+}
+
+.brand {
+    font-size: 25px;
+}
+
+.main-nav {
+    gap: 20px;
+}
+
+.main-nav .nav-button {
+    padding: 10px 18px;
+    border-radius: 8px;
+}
