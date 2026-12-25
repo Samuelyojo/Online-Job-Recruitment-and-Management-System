@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="../css/login.css">
+
+    <link rel="stylesheet" href="../css/comen Styling/style4all.css">
 </head>
 <body>
 
      <header> 
         <div id="header-box">
-            <img src="../assets/images/logo.png" alt="logo for our web" >
+            
             <h3>Hirehub</h3>
            
 
             <a href="../pages/Register.html" class="btn btn-registration">Register</a>
             <a href="../index.html" class="btn btn-home">Home</a>
+            <button id="theme-toggle" class="btn">Dark Mode</button>
         </div>
     </header>
     
@@ -24,14 +27,12 @@
             <h2>Login</h2>
             <form action="">
                 <label for="username">Username</label>
-                <input type="text" placeholder="user name"><br><br>
+                <input type="text" placeholder="user name" id="username"><br><br>
 
                 <label for="password">Password</label>
-                <input type="password"><br><br>
+                <input type="password" id="password"><br><br>
 
-                <button type="button" id="loginBtn" onclick="window.location.href='Admin-Dashboard.html' ">Login as admin</button><br>
-                <button type="button" id="loginBtn" onclick="window.location.href='Job-Seeker-Dashboard.html'">Login as job seeker</button><br>
-                <button type="button" id="loginBtn" onclick="window.location.href='Employer-Dashboard.html'">Login as employer</button><br>
+                <button type="button" id="loginBtn">Login</button><br>
                 
             </form>
         </div>
@@ -42,5 +43,7 @@
         <p>&copy; 2026 HireHub. All rights reserved.</p>
     </footer>
 
+    <script src="../java script/theme.js"></script>
+    <script src="../java script/login.js"></script>
 </body>
 </html>
