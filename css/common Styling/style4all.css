@@ -1,0 +1,53 @@
+
+/* Default Theme */
+:root, .warm-theme {
+  /* Backgrounds & Surfaces */
+  --bg-page: #f7f1e8;          /* Main body background */
+  --bg-surface: #fffaf3;       /* Header, sections, auth-container, footer */
+  --bg-card: #efe2d4;          /* .jobs and .descrption cards */
+  --bg-input: #ffffff;         /* Search input box */
+
+  /* Text Colors */
+  --text-main: #35251d;        /* Headings, links, main body text */
+  --text-muted: #756357;       /* Subtitles, placeholders, secondary info */
+  --text-on-btn: #fffaf3;      /* Text inside buttons */
+
+  /* Accents & Buttons */
+  --btn-bg: #8b5038;           /* Register & Login button background */
+  --btn-bg-hover: #713e2b;     /* Button hover state */
+  --btn-border: #8b5038;       /* Button border */
+
+  /* Borders & Dividers */
+  --border-color: #ddcbbd;     /* Card borders & auth-container top line */
+
+  /* Typography (Fonts) */
+  --font-heading: 'Times New Roman', Times, serif;
+  --font-body: system-ui, -apple-system, sans-serif;
+}
+
+/* Optional Dark Blue Theme*/
+.dark-blue-theme {
+  /* Backgrounds & Surfaces */
+  --bg-page: hsl(209, 54%, 13%);
+  --bg-surface: hsl(209, 54%, 25%);
+  --bg-card: hsl(209, 54%, 20%);
+  --bg-input: #ffffff;
+
+  /* Text Colors */
+  --text-main: hsl(208, 60%, 84%);
+  --text-input: #162330;
+  --text-muted: hsl(208, 40%, 65%);
+  --text-on-btn: #ffffff;
+
+  /* Accents & Buttons */
+  --btn-bg: #2563eb;
+  --btn-bg-hover: #1d4ed8;
+  --btn-border: #2563eb;
+
+  /* Borders & Dividers */
+  --border-color: hsla(14, 37%, 27%, 0.87);
+
+  /* Typography (Fonts) */
+  --font-heading: 'Times New Roman', Times, serif;
+  --font-body: system-ui, -apple-system, sans-serif;
+}

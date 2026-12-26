@@ -5,12 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
     <link rel="stylesheet" href="../css/register.css">
+
+    
+    <link rel="stylesheet" href="../css/common Styling/style4all.css">
 </head>
 <body>
 
     <header> 
         <div id="header-box">
-            <img src="../assets/images/logo.png" alt="logo for our web" >
+            <button id="theme-toggle" class="btn">Dark Mode</button>
             <h3>Hirehub</h3>
            
 
@@ -28,31 +31,35 @@
                 <label for="lastName">Last name</label>
                 <input type="text" id="lastName" placeholder="yosef">
                 
-                <label for="email">E-mail addres</label>
+                <label for="email">E-mail address</label>
                 <input type="email" id="email" placeholder="example001@gmail.com">
 
                 <label for="phoneNum">Phone number</label>
                 <input type="tel" id="phoneNum" placeholder="0912457896">
 
+                <label for="userName">User name</label>
+                <input type="text" id="userName" placeholder="ED-sami">
+
                 <label for="password">Password</label>
                 <input type="password" id="password">
 
-                <p>this part is for the Recruter</p>
+                <div id="employerPart">
+                    <label for="compName">Company name</label>
+                    <input type="text" id="companyName" placeholder="Mr.Prince">
+                    
+                    <label for="compAddress">Company address</label>
+                    <input type="text" id="companyAddress" placeholder="Mexico squar">
+                    
+                    <label for="compWeb">Company's website</label>
+                    <input type="text" id="companyWeb" placeholder="compWeb.com"> 
+                </div>
+                
+                <div id="radioBtn">
+                    <label for="actorType">Employee</label>
+                    <input type="radio" name="actorType" id="actorType" checked>
 
-                <label for="compName">Company name</label>
-                <input type="text" id="compName" placeholder="Mr.Prince">
-                
-                <label for="compAddress">Company address</label>
-                <input type="text" id="compAddress" placeholder="Mexico squar">
-                
-                <label for="compWeb">Company's website</label>
-                <input type="text" id="compWeb" placeholder="compWeb.com">
-                
-                <div>
-                    <label for="employee">Employee</label>
-                    <input type="radio" name="actorType">
-                    <label for="recruter">Recruter</label>
-                    <input type="radio" name="actorType">
+                    <label for="Recruiter">Recruiter</label>
+                    <input type="radio" name="actorType" id="actorType2">
                 </div>
 
                 <div id="Btn-container">
@@ -67,5 +74,8 @@
         <p>&copy; 2026 HireHub. All rights reserved.</p>
     </footer>
     
+    <script src="../java script/theme.js"></script>
+    <script src="../java script/register.js"></script>
+    <script src="../java script/users.js"></script>
 </body>
 </html>
