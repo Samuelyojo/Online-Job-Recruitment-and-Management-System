@@ -13,18 +13,14 @@ body{
     color: var(--text-main);
     
     display: flex;
-    width: 100%;
+    width: 99%;
     height: 80px;
-    gap: 2px;
+    gap: 6px;
     margin-bottom: 20px;
+    padding: 10px 5px;
     align-items: center;
 }
 
-#header-box img{
-    width: 70px;
-    height: 70px; 
-    border-radius: 30px;
-}
 #header-box h3{
     flex: 1.6;
     align-self: flex-end;

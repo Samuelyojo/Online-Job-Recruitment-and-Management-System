@@ -8,29 +8,22 @@ login.addEventListener("click", event => {
 });
 
 
-const user = [
-    {name:"sami",password:"12345",role:"admin"},
-    {name:"zeki",password:"12345",role:"employer"},
-    {name:"nati",password:"12345",role:"seeker"}
-];
-
-
 function auth(){
-    let namebool= false;
+    let userNamebool= false;
     let passwordbool = false;
     let userrole;
 
-  for (const u of user) {
-  if (u.name === user_name.value && u.password === Password.value) {
-    namebool = true;
+  for (const user of users) {
+  if (user.userName === user_name.value && user.password === Password.value) {
+    userNamebool = true;
     passwordbool = true;
-    userrole = u.role;
+    userrole = user.role;
     break; 
   }
 }
 
     
-    if (namebool && passwordbool) {
+    if (userNamebool && passwordbool) {
         if (userrole == "admin") {
             window.location.replace("Admin-Dashboard.html");
         } else if(userrole=="employer"){

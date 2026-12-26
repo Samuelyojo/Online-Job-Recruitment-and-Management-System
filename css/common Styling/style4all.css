@@ -1,6 +1,5 @@
-/* color.css */
 
-/* Default Theme (Warm Cream & Brown - currently active on your Home page) */
+/* Default Theme */
 :root, .warm-theme {
   /* Backgrounds & Surfaces */
   --bg-page: #f7f1e8;          /* Main body background */
@@ -26,7 +25,7 @@
   --font-body: system-ui, -apple-system, sans-serif;
 }
 
-/* Optional Dark Blue Theme (Your original colors from the top of your CSS) */
+/* Optional Dark Blue Theme*/
 .dark-blue-theme {
   /* Backgrounds & Surfaces */
   --bg-page: hsl(209, 54%, 13%);
