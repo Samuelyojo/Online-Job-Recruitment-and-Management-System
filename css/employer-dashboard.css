@@ -1,10 +1,10 @@
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background-color: #0F2132;
-    color: white;
+    background-color: var(--background-employer);
+    color: var(--body-color);
 }
 nav{
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
     display:flex;
     flex-direction:row;
     align-items: center;
@@ -12,27 +12,28 @@ nav{
     padding-left: 12px;
     padding-right: 90px;
     border-radius: 10px;
+    background-color: var(--nav-bg-color);
 }
 nav a{
     text-decoration: none;
-    color: #9b6756;
+    color: var(--nav-a);
     
 }
 nav a:last-child{
-    background-color: #8b4f3a;
-    color:#ffffff;
+    background-color: var(--nav-lastchild);
+    color:var(--nav-lastchild-color);
     border-radius: 10px;
     padding: 10px;
 }
 nav a:last-child:hover{
     padding: 15px;
-    color: #ffffff;
+    color: var(--body-color);
 }
 nav a:hover{
-    color:#2f27ce;
+    color:var(--nav-a-hover-and-welcome-card-hover);
 }
 nav a:active{
-    color:pink;
+    color:var(--nav-a-active);
 }
 
 nav h3{
@@ -53,19 +54,19 @@ main{
     flex-direction: column;
     align-items: flex-start;
     border:1px solid transparent;
-    background: linear-gradient(#0F2132,#0F2132) padding-box, linear-gradient(135deg,#f3dfc8 0%,#8e6552 45%,#4a332a 75%, #d9b79c 100%) border-box ;
+    background: var(--background-gradiant);
     border-radius: 10px;
     padding: 20px;
-    background-color: #0F2132;
+    background-color: var(--background-employer);
 }
 .Welcome-card a{
     text-decoration: none;
     font-size: large;
     font-weight: 300;
-    color: #9b6756;
+    color: var(--welcome-card-and-information-card-p-color);
 }
 .Welcome-card a:hover{
-    color:#2f27ce;
+    color:var(--nav-a-hover-and-welcome-card-hover);
 }
 .Welcome-card span{
     background-color: rgb(124, 231, 124);
@@ -84,17 +85,17 @@ main{
     margin-right: 10%;
 }
 .Information-card{
-    border:solid 1px #5d372b;
+    border:solid 1px var( --border-color);
     border-radius: 10px;
     padding: 10px;
-    background-color: #0d1d2c;
+    background-color: var(--Information-card-and-more-cards-bg-color);
     margin-left: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 .Information-card p{
-    color: #9b6756;
+    color: var(--welcome-card-and-information-card-p-color);
 }
 
 .Management-section{
@@ -102,28 +103,28 @@ main{
     flex-direction: row;
 }
 .Manage-Job-Openings{
-    border:solid 1px #5d372b;
+    border:solid 1px var( --border-color);
     margin-right: auto;
     border-radius: 10px;
     padding: 10px;
-    background-color: #0d1d2c;
+    background-color: var(--Information-card-and-more-cards-bg-color);
 }
 
 .Manage-Upcoming-Interviews{
-    border:solid 1px #5d372b;
+    border:solid 1px var( --border-color);
     border-radius: 10px;
     padding: 10px;
-    background-color: #0d1d2c;
+    background-color: var(--Information-card-and-more-cards-bg-color);
 }
 .Manage-Upcoming-Interviews p{
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var( --border-color);
 }
 .Management-section a{
     text-decoration: none;
-    color: #a24120;
+    color: var(--m-s-a-color);
 }
 .Management-section a:hover{
-    color: #2f27ce;
+    color: var(--nav-a-hover-and-welcome-card-hover);
 }
 .Manage-Job-Openings table{
     border-collapse: collapse;
@@ -141,17 +142,17 @@ main{
     border-radius: 7px;
 }
 .Hub{
-    color: green;
+    color: var(--hub);
 }
 .Information-card:hover{
-    border-color: #0F2132;
-    background-color: #223e59;
+    border-color: var(--background-employer);
+    background-color: var(--I-c-hover);
 }
 
 .Job-Description{
-    background-color: #0d1d2c;
+    background-color: var(--Information-card-and-more-cards-bg-color);
     border-radius: 10px;
-    border: solid 1px #5d372b;
+    border: solid 1px var(--border-color);
     padding: 20px;
     display: flex;
     flex-direction: column;
@@ -176,22 +177,22 @@ main{
     flex-direction: column;
     padding: 10px;
     width: 71.2%;
-    background-color: #0d1d2c;
-    border: solid 1px #5d372b;  
+    background-color: var(--Information-card-and-more-cards-bg-color);
+    border: solid 1px var(--border-color);  
 }
 .Edit-Job-Card a{
     text-decoration: none;
-    color: #9b6756;
+    color: var(--nav-a);
 }
 .Edit-Job-Card a:hover{
-    color: #2f27ce;
+    color: var(--nav-a-hover-and-welcome-card-hover);
 }
 .Edit-Job-Table {
     border-collapse: collapse;
     width: 100%;
 }
 .Edit-Job-Table tr,th,td {
-    border: 1px solid #28180c;
+    border: 1px solid var(--edit-j-border);
     padding: 6px;
 }
 .Post-Job-Main{
@@ -207,53 +208,64 @@ main{
     margin-left: 88px;
     width: 80.7%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .inputs3{
     margin-left: 8px;
     width: 80.2%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .inputs4{
     margin-left: 45px;
     width: 80.5%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .inputs5{
     margin-left: 103px;
     width: 80%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .inputs6{
     margin-left: 87px;
     width: 80%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .inputs7{
     margin-left: 47px;
     width: 80.2%;
     border-radius: 5px;
-    border-color: white;
+    border-color: var(--body-color);
 }
 .button{
-    background-color: #0d1d2c;
-    color: white;
+    background-color: var(--Information-card-and-more-cards-bg-color);
+    color: var(--body-color);
     border-radius: 10px;
     border:0px;
     height: 25px;
 }
 .button:hover{
-    background-color: #1a344d;
+    background-color: var(--button-hover);
 }
 .Post-Job-Button{
     margin-left:auto;
 }
+#theme-toggle{
+    background-color: var(--theme-button-bg-color);
+    color: var(--theme-button-color);
+    border-radius: 5px;
+    border:none;
+    padding: 10px;
+    
+}
+#theme-toggle:hover{
+    transform: translateY(-2px);
+}
 footer{
-    color:rgb(205, 171, 149);
+    color:var(--footer);
     display: flex;
     justify-content: center;
 }

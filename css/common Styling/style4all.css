@@ -23,6 +23,30 @@
   /* Typography (Fonts) */
   --font-heading: 'Times New Roman', Times, serif;
   --font-body: system-ui, -apple-system, sans-serif;
+
+
+  /*for employer-dashboard and post job*/
+  --background-employer:#f7f1e8;
+  --body-color:#35251d;
+  --nav-bg-color:#fffaf3;
+  --border-color:#966e62;
+  --nav-a:#9b6756;
+  --nav-lastchild:#8b4f3a;
+  --nav-lastchild-color:white;
+  --nav-last-child-hover:white;
+  --nav-a-hover-and-welcome-card-hover:#2f27ce;
+  --nav-a-active:pink;
+  --background-gradiant:linear-gradient(#efe2d4,#efe2d4) padding-box, linear-gradient(135deg,#f3dfc8 0%,#8e6552 45%,#4a332a 75%, #d9b79c 100%) border-box;; 
+  --welcome-card-and-information-card-p-color:#9b6756;
+  --Information-card-and-more-cards-bg-color:#efe2d4;
+  --m-s-a-color:#a24120;
+  --hub:green;
+  --I-c-hover:#d3c5b6;
+  --edit-j-border:#28180c;
+  --button-hover:#c2b19f;
+  --footer:#756357;
+  --theme-button-bg-color:#8b4f3a;
+  --theme-button-color:white;
 }
 
 /* Optional Dark Blue Theme*/
@@ -50,4 +74,26 @@
   /* Typography (Fonts) */
   --font-heading: 'Times New Roman', Times, serif;
   --font-body: system-ui, -apple-system, sans-serif;
+
+  
+  /*for employer-dashboard and post job*/
+  --background-employer:#0f2132;
+  --body-color:white;
+  --nav-bg-color:#0f2132;
+  --border-color:#5d372b;
+  --nav-a:#9b6756;
+  --nav-lastchild:#8b4f3a;
+  --nav-lastchild-color:white;
+  --nav-last-child-hover:white;
+  --nav-a-hover-and-welcome-card-hover:#2f27ce;
+  --nav-a-active:pink;
+  --background-gradiant:linear-gradient(#0F2132,#0F2132) padding-box, linear-gradient(135deg,#f3dfc8 0%,#8e6552 45%,#4a332a 75%, #d9b79c 100%) border-box; 
+  --welcome-card-and-information-card-p-color:#9b6756;
+  --Information-card-and-more-cards-bg-color:#0d1d2c;
+  --m-s-a-color:#a24120;
+  --hub:green;
+  --I-c-hover:#223e59;
+  --edit-j-border:#28180c;
+  --button-hover:#1a344d;
+  --footer:rgb(205,171,149);
 }
