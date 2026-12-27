@@ -5,7 +5,7 @@ const body = document.body;
 const savedTheme = localStorage.getItem('site-theme');
 if (savedTheme === 'dark') {
   body.classList.add('dark-blue-theme');
-  toggleBtn.textContent = 'Light Mode';
+  toggleBtn.textContent = '☀️';
 }
 
 toggleBtn.addEventListener('click', () => {
@@ -13,9 +13,9 @@ toggleBtn.addEventListener('click', () => {
 
   if (body.classList.contains('dark-blue-theme')) {
     localStorage.setItem('site-theme', 'dark');
-    toggleBtn.textContent = 'Light Mode';
+    toggleBtn.textContent = '☀️';
   } else {
     localStorage.setItem('site-theme', 'light');
-    toggleBtn.textContent = 'Dark Mode';
+    toggleBtn.textContent = '🌑';
   }
 });
