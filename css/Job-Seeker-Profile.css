@@ -6,15 +6,15 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.5;
-  color: white;
-  background-color: #0F2132;
+  color: var(--text-main);
+  background-color: var(--bg-page);
 }
 
 a {
-  color: #9b6756;
+  color: var(--btn-bg);
   text-decoration: none;
 }
 
@@ -25,8 +25,8 @@ a:hover {
 nav {
   padding: 0 20px;
   overflow: hidden;
-  background-color: #0d1d2c;
-  border-bottom: 1px solid #5d372b;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
 }
 
 nav a {
@@ -35,7 +35,7 @@ nav a {
 }
 
 nav a:hover {
-  background-color: #5d372b;
+  background-color: var(--btn-bg-hover);
   text-decoration: none;
 }
 
@@ -64,8 +64,8 @@ nav .logout {
 .card {
   padding: 22px;
   margin-bottom: 20px;
-  background-color: #0d1d2c;
-  border: 1px solid #5d372b;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
 }
 
 .avatar {
@@ -75,8 +75,8 @@ nav .logout {
   line-height: 70px;
   font-size: 24px;
   font-weight: bold;
-  background-color: #0F2132;
-  border: 1px solid #5d372b;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
 }
 
 .side h2 {
@@ -87,20 +87,20 @@ nav .logout {
   display: inline-block;
   padding: 3px 12px;
   margin: 12px 0 16px 0;
-  border: 1px solid #9b6756;
+  border: 1px solid var(--btn-border);
 }
 
 .bar {
   height: 8px;
   margin: 6px 0 16px 0;
-  background-color: #0F2132;
-  border: 1px solid #5d372b;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
 }
 
 .barfill {
   width: 65%;
   height: 100%;
-  background-color: #9b6756;
+  background-color: var(--btn-bg);
 }
 
 .menu {
@@ -111,11 +111,11 @@ nav .logout {
 .menu a {
   display: block;
   padding: 8px 10px;
-  border-top: 1px solid #5d372b;
+  border-top: 1px solid var(--border-color);
 }
 
 .menu a:hover {
-  background-color: #5d372b;
+  background-color: var(--btn-bg-hover);
   text-decoration: none;
 }
 
@@ -152,11 +152,11 @@ label {
 input, select, textarea {
   width: 100%;
   padding: 9px 10px;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
-  color: white;
-  background-color: #0F2132;
-  border: 1px solid #5d372b;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
 }
 
 .buttonrow {
@@ -167,17 +167,17 @@ input, select, textarea {
 
 button {
   padding: 9px 18px;
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 14px;
   font-weight: bold;
-  color: white;
-  background-color: #5d372b;
-  border: 1px solid #9b6756;
+  color: var(--text-on-btn);
+  background-color: var(--btn-bg);
+  border: 1px solid var(--btn-border);
   cursor: pointer;
 }
 
 button:hover {
-  background-color: #9b6756;
+  background-color: var(--btn-bg-hover);
 }
 
 .main ul {
@@ -196,15 +196,15 @@ table {
 th, td {
   padding: 10px;
   text-align: left;
-  border: 1px solid #5d372b;
+  border: 1px solid var(--border-color);
 }
 
 th {
-  background-color: #5d372b;
+  background-color: var(--bg-surface);
 }
 
 footer {
   padding: 20px;
   text-align: center;
-  border-top: 1px solid #5d372b;
+  border-top: 1px solid var(--border-color);
 }

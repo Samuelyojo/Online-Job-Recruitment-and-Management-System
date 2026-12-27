@@ -5,17 +5,17 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #0F2132;
-    color: white;
+    font-family: var(--font-body);
+    background-color: var(--bg-page);
+    color: var(--text-main);
 }
 
 /* Header */
 
 .site-header {
-    background-color: #0F2132;
+    background-color: var(--bg-surface);
     padding: 18px 6%;
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .header-content {
@@ -29,7 +29,7 @@ body {
 }
 
 .logo span {
-    color: #9b6747;
+    color: var(--btn-bg);
 }
 
 nav {
@@ -39,25 +39,25 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #6e3714;
+    color: var(--text-muted);
 }
 nav a:hover{
-    color: #d14617;
+    color: var(--btn-bg-hover);
 }
 nav .active {
-    color: #9b6747;
+    color: var(--btn-bg);
     font-weight: bold;
 }
 
 .logout {
     text-decoration: none;
-    color: white;
-    background-color: #332116;
+    color: var(--text-on-btn);
+    background-color: var(--btn-bg);
     padding: 10px 18px;
     border-radius: 4px;
 }
 .logout:hover{
-    background-color: #d14617;
+    background-color: var(--btn-bg-hover);
 }
 
 /* Main Dashboard */
@@ -84,14 +84,14 @@ nav .active {
 }
 
 .summary-box {
-    background-color: #05111d;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     padding: 22px;
     border-radius: 6px;
     flex: 1;
 }
 .summary-box:hover{
-    background-color: #f1825d;
+    background-color: var(--btn-bg-hover);
 }
 
 .summary-box h3 {
@@ -102,12 +102,12 @@ nav .active {
 .summary-box p {
     font-size: 27px;
     font-weight: bold;
-    color: #9b6747;
+    color: var(--btn-bg);
     margin-bottom: 8px;
 }
 
 .summary-box small {
-    color: #777;
+    color: var(--text-muted);
 }
 
 /* Middle Section */
@@ -119,8 +119,8 @@ nav .active {
 }
 
 .management, .recent-activities {
-    background-color: #05111d;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 6px;
     padding: 22px;
 }
@@ -139,39 +139,39 @@ nav .active {
 
 .management p {
     margin-bottom: 20px;
-    color: #777;
+    color: var(--text-muted);
 }
 
 .management-links a {
     display: block;
     padding: 13px;
     margin-bottom: 9px;
-    background-color: #0F2132;
-    color: #9b6747;
+    background-color: var(--bg-page);
+    color: var(--btn-bg);
     text-decoration: none;
     border-radius: 4px;
 }
 .management-links a:hover{
-    color: #d14617;
+    color: var(--btn-bg-hover);
 }
 
 .activity {
     padding: 15px 0;
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .activity small {
     display: block;
-    color: #9b6747;
+    color: var(--btn-bg);
     margin-top: 6px;
 }
 
 /* Verification Table */
 
 .company-requests {
-    background-color: #05111d;
+    background-color: var(--bg-card);
     padding: 22px;
-    border: 1px solid #5d372b;
+    border: 1px solid var(--border-color);
     border-radius: 6px;
     margin-bottom: 30px;
 }
@@ -181,7 +181,7 @@ nav .active {
 }
 
 .company-requests p {
-    color: #777;
+    color: var(--text-muted);
     margin-bottom: 20px;
 }
 
@@ -193,30 +193,30 @@ table {
 
 th, td {
     padding: 15px 12px;
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
 }
 
 th {
-    background-color: #05111d;
+    background-color: var(--bg-surface);
 }
 
 td a {
-    color: #9b6747;
+    color: var(--btn-bg);
     text-decoration: none;
     font-weight: bold;
 }td a:hover{
-    color: #d14617;
+    color: var(--btn-bg-hover);
 }
 tr:hover td{
-    background-color: #cc613d; 
+    background-color: var(--btn-bg-hover);
 }
 
 
 /* Footer */
 
 footer {
-    background-color: #0F2132;
-    color: white;
+    background-color: var(--bg-surface);
+    color: var(--text-main);
     text-align: center;
     padding: 22px;
 }

@@ -1,11 +1,12 @@
 body{
-    background-color: #0F2132;
-    font-family: sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: var(--font-body);
     max-width: 1100px;
     margin: auto;
 }
 .nav_sec{
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -18,7 +19,7 @@ body{
 }
 .nav_item{
     display:inline;
-    color: white;
+    color: var(--text-main);
     font-size: 18px;
     text-decoration: none;
     margin-left: 20px;
@@ -27,7 +28,7 @@ body{
 h1{
     /* border: 3px solid red; */
     width: fit-content;
-    color: white;
+    color: var(--text-main);
 }
 
 .prof_div{
@@ -53,8 +54,8 @@ h1{
     display: flex;
     gap: 16px;
     padding: 20px;
-    background-color: #05111d;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 15px;
     /* border: 3px solid red; */
 }
@@ -65,17 +66,17 @@ h1{
     margin: 0px;
     font-size: 28px;
     font-weight: bold;
-    color: white;
+    color: var(--text-main);
 }
 .stat_label{
     margin: 0px;
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .stat_card:hover{
     /* background-color: rgb(4, 42, 255); */
-    background-color: #9b6756;
-    border-color: #3b82f6;
+    background-color: var(--btn-bg-hover);
+    border-color: var(--btn-border);
 }
 
 
@@ -84,39 +85,39 @@ h1{
     margin-top: 35px;
 }
 .section_title{
-    color: white;
+    color: var(--text-muted);
     font-size: 22px;
     margin-bottom: 15px;
 }
 
 .table_wrap{
-    border: 1px solid #5d372b;
+    border: 1px solid var(--border-color);
     border-radius: 15px;
 }
 .app_table{
     width: 100%;
     border-collapse: collapse;
-    color: white;
+    color: var(--text-main);
     /* border: 3px solid red; */
 }
 .app_table th{
     text-align: left;
     padding: 14px 20px;
-    color: rgb(156, 163, 175);
-    background-color: rgb(18, 66, 105);
-    border-bottom: 1px solid #5d372b;
+    color: var(--text-muted);
+    background-color: var(--bg-surface);
+    border-bottom: 1px solid var(--border-color);
 }
 .app_table td{
     padding: 14px 20px;
-    background-color: #05111d;
-    border-bottom: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
 }
 tr:hover td{
-    background-color: #9b6756;
+    background-color: var(--btn-bg-hover);
 }
 
 .view_link{
-    color: rgb(18, 66, 105);
+    color: var(--btn-bg);
     text-decoration: none;
 }
 
@@ -124,10 +125,10 @@ tr:hover td{
 .footer{
     margin-top: 50px;
     padding: 20px;
-    background-color: #0F2132;
-    border-top: 1px solid #5d372b;
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-color);
     text-align: center;
-    color: white;
+    color: var(--text-main);
     font-size: 12px;
 }
 .footer p{
@@ -147,45 +148,45 @@ tr:hover td{
     flex-direction: column;
     gap: 6px;
     padding: 20px;
-    background-color: #05111d;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 10px;
 }
 .job_card:hover{
     /* background-color: rgb(4, 42, 255); */
-    background-color: #9b6756;
-    border-color: #3b82f6;
+    background-color: var(--btn-bg-hover);
+    border-color: var(--btn-border);
 }
 .job_title{
     margin: 0px;
     font-size: 18px;
-    color: white;
+    color: var(--text-main);
 }
 .job_company{
     margin: 0px;
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .job_type{
     margin: 0px;
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .job_salary{
     margin: 0px;
     font-size: 14px;
     font-weight: bold;
-    color: white;
+    color: var(--text-main);
 }
 .job_card .view_link{
     margin-top: 10px;
 }
 
 .nav_item:hover{
-    color: #d14617;
+    color: var(--btn-bg-hover);
 }
 .view_link:hover{
-    color: #d14617;
+    color: var(--btn-bg-hover);
     text-decoration: underline;
 }
 
@@ -197,8 +198,8 @@ tr:hover td{
 .activity_list{
     margin: 0px;
     padding: 0px;
-    background-color: #05111d;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 15px;
 }
 .activity_item{
@@ -207,20 +208,20 @@ tr:hover td{
     align-items: center;
     gap: 16px;
     padding: 16px 20px;
-    border-bottom: 1px solid #5d372b;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .activity_text{
     margin: 0px;
     font-size: 15px;
-    color: rgb(158, 160, 163);
+    color: var(--text-muted);
 }
 .activity_text strong{
-    color: white;
+    color: var(--text-main);
 }
 .activity_time{
     font-size: 13px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 
 
@@ -233,48 +234,48 @@ tr:hover td{
     align-items: center;
     gap: 20px;
     padding: 24px;
-    background-color: #0d1d2c;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 15px;
 }
 
 
 .job_header_title{
     font-size: 28px;
-    color: white;
+    color: var(--text-main);
 }
 .job_header_company{
     font-size: 16px;
-    color: white;
+    color: var(--text-main);
 }
 .job_header_meta{
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 
 .btn_apply{
     margin-right: 7px;
     padding: 12px;
     font-size: 16px;
-    color: white;
-    background-color: rgb(59, 130, 246);
-    border: 1px solid #5d372b;
+    color: var(--text-on-btn);
+    background-color: var(--btn-bg);
+    border: 1px solid var(--btn-border);
     border-radius: 10px;
 }
 .btn_apply:hover{
-    background-color: rgb(37, 99, 235);
+    background-color: var(--btn-bg-hover);
     cursor: pointer;
 }
 .btn_save{
     padding: 12px;
     font-size: 16px;
-    color: white;
+    color: var(--text-main);
     background-color: transparent;
-    border: 1px solid #5d372b;
+    border: 1px solid var(--border-color);
     border-radius: 10px;
 }
 .btn_save:hover{
-    border-color: rgb(59, 130, 246);
+    border-color: var(--btn-border);
     cursor: pointer;
 }
 
@@ -283,11 +284,11 @@ tr:hover td{
 }
 .job_text{
     margin: 0px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .job_list{
     margin: 0px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 
 .skill_tags{
@@ -297,28 +298,28 @@ tr:hover td{
 .skill_tag{
     padding: 6px 14px;
     font-size: 14px;
-    color: rgb(147, 197, 253);
-    background-color: rgb(30, 58, 138);
-    border: 1px solid #5d372b;
+    color: var(--text-muted);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 20px;
 }
 
 .overview_card{
     padding: 20px;
     margin-bottom: 16px;
-    background-color: #0d1d2c;
-    border: 1px solid #5d372b;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     border-radius: 15px;
 }
 .overview_title{
     margin: 0px 0px 12px;
     font-size: 18px;
-    color: white;
+    color: var(--text-main);
 }
 .overview_text{
     margin: 0px 0px 12px;
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .overview_list{
     margin: 0px;
@@ -334,11 +335,11 @@ tr:hover td{
 
 .overview_label{
     font-size: 14px;
-    color: rgb(156, 163, 175);
+    color: var(--text-muted);
 }
 .overview_value{
     font-size: 14px;
     font-weight: bold;
-    color: white;
+    color: var(--text-main);
     text-align: right;
 }

@@ -51,7 +51,7 @@ body{
     font-size: 5rem;
     font-family: var(--font-heading);
 }
-#first input{
+#searchBar{
     font-size: 2rem;
     border-radius: 10px;
     border: none;
@@ -67,6 +67,9 @@ body{
     width: 100%;
     flex: 1;
     border-radius: 10px;
+
+    margin: 6px;
+    padding: 10px;
 }
 .jobs{
     background-color: var(--bg-card);
@@ -74,7 +77,6 @@ body{
     border-radius: 8px;
     padding: 7px;
     margin: 5px;
-    flex: auto;
     cursor: pointer;
 }
 .jobs:hover{
