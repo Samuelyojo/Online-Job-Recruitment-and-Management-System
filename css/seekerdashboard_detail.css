@@ -279,6 +279,8 @@ tr:hover td{
 }
 
 .job_block{
+    
+    border-bottom: 1px solid #5d372b;
     margin-bottom: 28px;
 }
 .job_text{
@@ -293,6 +295,7 @@ tr:hover td{
 .skill_tags{
     display: flex;
     gap: 10px;
+    padding-bottom: 10px;
 }
 .skill_tag{
     padding: 6px 14px;
@@ -341,4 +344,9 @@ tr:hover td{
     font-weight: bold;
     color: white;
     text-align: right;
+}
+
+.mainborder{
+    border: 1px solid #5d372b;
+    padding: 10px;
 }
