@@ -36,8 +36,22 @@ const initial_jobs=[{
     education:"Diploma",
     salary:28000,
     applicants:20,
-    status:'Closed',
+    status:'Active',
     description:'Create brand assets, social graphics, and campaigin visuals.'
+
+},
+
+{
+    id:'job-4',
+    title:'UI/UX Designer',
+    type:'Remote',
+    location:'Addis Ababa',
+    deadline:'2026-12-30',
+    education:"Diploma",
+    salary:28000,
+    applicants:20,
+    status:'Active',
+    description:' Design clean web layouts'
 
 }];
 

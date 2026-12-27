@@ -1,9 +1,9 @@
 const employerPart = document.getElementById("employerPart");
-const actorType = document.getElementById("actorType");
-const actorType2 = document.getElementById("actorType2");
+const Employee = document.getElementById("Employee");
+const Recruiter = document.getElementById("Recruiter");
 
 function updateFormVisibility() {
-  if (actorType2.checked) {
+  if (Recruiter.checked) {
     employerPart.style.display = "block";
   } else {
     employerPart.style.display = "none";
@@ -12,8 +12,8 @@ function updateFormVisibility() {
 
 updateFormVisibility();
 
-actorType.addEventListener("change", updateFormVisibility);
-actorType2.addEventListener("change", updateFormVisibility);
+Employee.addEventListener("change", updateFormVisibility);
+Recruiter.addEventListener("change", updateFormVisibility);
 
 
 ///////////////////Form part////////////////
@@ -33,7 +33,7 @@ const companyWebInput = document.getElementById("companyWeb");
 regForm.addEventListener("submit", (event) => {
   event.preventDefault(); 
 
-  const selectedRole = actorType2.checked ? "employer" : "seeker";
+  const selectedRole = Recruiter.checked ? "employer" : "seeker";
 
   const newUser = {
     Fname: firstNameInput.value.trim(),
