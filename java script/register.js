@@ -1,23 +1,3 @@
-const employerPart = document.getElementById("employerPart");
-const Employee = document.getElementById("Employee");
-const Recruiter = document.getElementById("Recruiter");
-
-function updateFormVisibility() {
-  if (Recruiter.checked) {
-    employerPart.style.display = "block";
-  } else {
-    employerPart.style.display = "none";
-  }
-}
-
-updateFormVisibility();
-
-Employee.addEventListener("change", updateFormVisibility);
-Recruiter.addEventListener("change", updateFormVisibility);
-
-
-///////////////////Form part////////////////
-
 const regForm = document.getElementById("regForm");
 const firstNameInput = document.getElementById("firstName"); 
 const lastNameInput = document.getElementById("lastName");
@@ -29,6 +9,33 @@ const passwordInput = document.getElementById("password");
 const companyNameInput = document.getElementById("companyName");
 const companyAddressInput = document.getElementById("companyAddress");
 const companyWebInput = document.getElementById("companyWeb");
+
+const employerPart = document.getElementById("employerPart");
+const Employee = document.getElementById("Employee");
+const Recruiter = document.getElementById("Recruiter");
+
+function updateFormVisibility() {
+  if (Recruiter.checked) {
+    employerPart.style.display = "block";
+      companyNameInput.required = true;
+      companyAddressInput.required = true;
+      companyWebInput.required = true;
+  } else {
+    employerPart.style.display = "none";
+      companyNameInput.required = false;
+      companyAddressInput.required = false;
+      companyWebInput.required = false;
+  }
+}
+
+updateFormVisibility();
+
+Employee.addEventListener("change", updateFormVisibility);
+Recruiter.addEventListener("change", updateFormVisibility);
+
+
+///////////////////Form part////////////////
+
 
 regForm.addEventListener("submit", (event) => {
   event.preventDefault(); 
