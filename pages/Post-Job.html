@@ -20,7 +20,7 @@
     <main class="Post-Job-Main">
         <div class="Job-Description">
             <h2>Create New Job Opening</h2>
-            <form action="" class="Job-Form">
+            <form action="" class="Job-Form" id="job-info">
                 <div class="Form-row">
                     <label for="Job-Title">Job Title: </label>
                     <input type="text" id="Job-Title" class="inputs1">
@@ -75,6 +75,7 @@
                     <th>Status</th>
                     <th>Action</th>
                 </tr>
+                <tbody id="edit-jobs-body">
                 <tr>
                     <td>Backend-Developer</td>
                     <td>Addis Ababa. Full-time</td>
@@ -96,10 +97,14 @@
                     <td>Closed</td>
                     <td><a href="">Edit</a></td>
                 </tr>
+                </tbody>
             </table>
         </div>
     </main>
     <footer><p>&copy; 2026 Online Job Recruitment and Management System</p></footer>
     <script src="../java script/theme.js"></script>
+    <script src="../java script/employer-storage.js"></script>
+    <script src="../java script/post-job.js"></script>
+    <script src="../java script/job-insertion.js"></script>
 </body>
 </html>
