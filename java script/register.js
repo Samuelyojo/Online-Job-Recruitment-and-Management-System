@@ -35,12 +35,21 @@ Recruiter.addEventListener("change", updateFormVisibility);
 
 
 ///////////////////Form part////////////////
-
+phoneNumInput.addEventListener("input", (event) => {
+  event.target.value = event.target.value.replace(/(?!^\+)[^0-9]/g, "");
+});
 
 regForm.addEventListener("submit", (event) => {
   event.preventDefault(); 
 
   const selectedRole = Recruiter.checked ? "employer" : "seeker";
+  
+  const phone = phoneNumInput.value.trim();
+  const phoneRegex = /^[0-9]{10}$/;
+  if (!phoneRegex.test(phone)) {
+    alert("Please enter a valid phone number.");
+    return;
+  }
 
   const newUser = {
     Fname: firstNameInput.value.trim(),

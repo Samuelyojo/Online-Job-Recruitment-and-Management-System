@@ -36,22 +36,22 @@
                 <input type="email" id="email" required  placeholder="example001@gmail.com">
 
                 <label for="phoneNum">Phone number</label>
-                <input type="tel" id="phoneNum" required  placeholder="0912457896">
+                <input type="tel" id="phoneNum" inputmode="numeric" pattern="^[0-9]{10}$" required  placeholder="0912457896">
 
                 <label for="userName">User name</label>
                 <input type="text" id="userName" required  placeholder="ED-sami">
 
                 <label for="password">Password</label>
-                <input type="password" required  id="password">
+                <input type="password" required minlength="8" id="password">
 
                 <div id="employerPart">
-                    <label for="compName">Company name</label>
+                    <label for="companyName">Company name</label>
                     <input type="text" id="companyName"  placeholder="Mr.Prince">
                     
-                    <label for="compAddress">Company address</label>
+                    <label for="companyAddress">Company address</label>
                     <input type="text" id="companyAddress"  placeholder="Mexico squar">
                     
-                    <label for="compWeb">Company's website</label>
+                    <label for="companyWeb">Company's website</label>
                     <input type="text" id="companyWeb"  placeholder="compWeb.com"> 
                 </div>
                 
