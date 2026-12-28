@@ -231,7 +231,6 @@ tr:hover td{
     align-items: center;
     gap: 16px;
     padding: 16px 20px;
-    border-bottom: 1px solid var(--border-color);
 }
 
 .activity_text{
@@ -373,4 +372,9 @@ tr:hover td{
 .mainborder{
     border: 1px solid #5d372b;
     padding: 10px;
+}
+.btn_apply:disabled,
+.btn_save:disabled {
+    opacity: 0.6;
+    cursor: default;
 }
