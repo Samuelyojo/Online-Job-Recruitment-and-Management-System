@@ -18,7 +18,6 @@ const jobData = {
         ],
         benefits: ["Health insurance", "Flexible working hours", "Learning and development budget", "Paid time off"],
         skills: ["HTML", "CSS", "JavaScript", "Git"],
-        // Salary, Job Type, Location, Posted, Deadline
         overview: ["25k - 40k birr", "Full-time", "Remote", "Dec 3, 2026", "Dec 31, 2026"]
     },
 
@@ -54,7 +53,6 @@ if (document.querySelector(".job_header_title")) {
     document.querySelector(".job_header_meta").textContent = currentJob.meta;
     document.querySelector(".job_text").textContent = currentJob.about;
 
-    // Responsibilities, Requirements, Benefits (in page order)
     const lists = document.querySelectorAll(".job_list");
     [currentJob.responsibilities, currentJob.requirements, currentJob.benefits].forEach((items, i) => {
         lists[i].innerHTML = items.map(text => `<li>${text}</li><br>`).join("");

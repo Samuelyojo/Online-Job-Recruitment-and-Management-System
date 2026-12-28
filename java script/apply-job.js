@@ -24,7 +24,7 @@ if (document.querySelector("#fullname")) {
     const fieldIds = ["fullname", "email", "phone", "location", "linkedin", "website",
                       "summarytext", "skilllist", "role", "jobtype", "preflocation", "arrangement"];
 
-    // Put previously saved values back into the inputs
+    
     const savedProfile = JSON.parse(localStorage.getItem("seekerProfile"));
 
     if (savedProfile) {
@@ -33,7 +33,6 @@ if (document.querySelector("#fullname")) {
         });
     }
 
-    // Collect the values into one object and store it
     function saveProfile() {
         const profile = {};
 
@@ -47,9 +46,8 @@ if (document.querySelector("#fullname")) {
         localStorage.setItem("seekerProfile", JSON.stringify(profile));
     }
 
-    saveProfile(); // store the current values when the page opens
+    saveProfile(); 
 
-    // Save again when a Save button is clicked, without reloading
     document.querySelectorAll(".main form").forEach(form => {
         form.addEventListener("submit", event => {
             event.preventDefault();
@@ -153,7 +151,6 @@ if (dashboardTable && jobCards) {
 }
 
 function showDetails(job, row) {
-    // If it's already open, close it
     const next = row.nextElementSibling;
     if (next && next.classList.contains("details-row")) {
         next.remove();
@@ -171,12 +168,11 @@ function showDetails(job, row) {
         `Their skills include ${p.skilllist}. ` +
         `Contact them at ${p.email} or ${p.phone}.`;
 
-    // A table needs a row and a cell to hold the div
     const detailsRow = document.createElement("tr");
     detailsRow.className = "details-row";
 
     const cell = document.createElement("td");
-    cell.colSpan = 5; // stretch across all five columns
+    cell.colSpan = 5; 
     cell.appendChild(box);
     detailsRow.appendChild(cell);
 
@@ -186,7 +182,6 @@ function showDetails(job, row) {
 const applicantTable = document.querySelector(".applicants-section tbody");
 
 if (applicantTable) {
-    // Only applications that carry a profile
     const applications = getList("appliedJobs").filter(job => job.applicant);
 
     applications.forEach(job => {
@@ -203,7 +198,6 @@ if (applicantTable) {
             <td><a class="table-link" href="#">Review</a></td>
         `;
 
-        // textContent shows typed text safely
         row.querySelector("strong").textContent = job.applicant.fullname;
         row.querySelector(".applicant-email").textContent = job.applicant.email;
 
