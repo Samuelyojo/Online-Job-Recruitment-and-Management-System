@@ -8,20 +8,23 @@
     <link rel="stylesheet" href="../css/common Styling/style4all.css">
 </head>
 <body>
+
     <!-- Website header -->
     <header class="site-header">
         <a href="../index.html" class="logo"><span>Hire</span><span class="logo-accent">Hub</span></a>
+
         <nav class="main-nav">
             <a href="Jobs.html" class="active">Find jobs</a>
             <a href="Companies.html">Companies</a>
             <a href="#">Career resources</a>
         </nav>
+
         <div class="header-actions">
             <a href="Login.html">Log in</a>
             <a href="Register.html" class="create-account">Create account</a>
         </div>
+
         <button id="theme-toggle" class="theme-btn">Dark Mode</button>
-    
     </header>
 
     <main>
@@ -33,11 +36,13 @@
 
             <form class="search-panel" action="Jobs.html" method="get">
                 <label>What are you looking for?
-                    <input type="text" name="keyword" placeholder="Job title, skill or company">
+                    <input type="text" id="keyword" name="keyword" placeholder="Job title, skill or company">
                 </label>
+
                 <label>Where?
-                    <input type="text" name="location" placeholder="City or remote">
+                    <input type="text" id="location" name="location" placeholder="City or remote">
                 </label>
+
                 <button type="submit">Search jobs</button>
             </form>
 
@@ -56,11 +61,12 @@
                     <h2>Explore open positions</h2>
                     <p>Find the role that fits your experience and ambitions.</p>
                 </div>
+
                 <label class="sort-label">Sort:
-                    <select name="sort">
-                        <option>Newest first</option>
-                        <option>Oldest first</option>
-                        <option>Salary: high to low</option>
+                    <select id="sort" name="sort">
+                        <option value="newest">Newest first</option>
+                        <option value="oldest">Oldest first</option>
+                        <option value="salary">Salary: high to low</option>
                     </select>
                 </label>
             </div>
@@ -74,110 +80,142 @@
 
                     <div class="filter-group">
                         <h4>Job category</h4>
-                        <label><input type="checkbox"> Technology</label>
-                        <label><input type="checkbox"> Design</label>
-                        <label><input type="checkbox"> Business</label>
-                        <label><input type="checkbox"> Marketing</label>
-                        <label><input type="checkbox"> Finance</label>
+                        <label><input type="checkbox" value="Technology"> Technology</label>
+                        <label><input type="checkbox" value="Design"> Design</label>
+                        <label><input type="checkbox" value="Business"> Business</label>
+                        <label><input type="checkbox" value="Marketing"> Marketing</label>
+                        <label><input type="checkbox" value="Finance"> Finance</label>
                     </div>
 
                     <div class="filter-group">
                         <h4>Employment type</h4>
-                        <label><input type="checkbox"> Full-time</label>
-                        <label><input type="checkbox"> Part-time</label>
-                        <label><input type="checkbox"> Contract</label>
-                        <label><input type="checkbox"> Internship</label>
+                        <label><input type="checkbox" value="Full-time"> Full-time</label>
+                        <label><input type="checkbox" value="Part-time"> Part-time</label>
+                        <label><input type="checkbox" value="Contract"> Contract</label>
+                        <label><input type="checkbox" value="Internship"> Internship</label>
                     </div>
 
                     <div class="filter-group">
                         <h4>Workplace</h4>
-                        <label><input type="checkbox"> On-site</label>
-                        <label><input type="checkbox"> Hybrid</label>
-                        <label><input type="checkbox"> Remote</label>
+                        <label><input type="checkbox" value="On-site"> On-site</label>
+                        <label><input type="checkbox" value="Hybrid"> Hybrid</label>
+                        <label><input type="checkbox" value="Remote"> Remote</label>
                     </div>
 
                     <div class="filter-group">
                         <h4>Experience</h4>
-                        <label><input type="checkbox"> Entry level</label>
-                        <label><input type="checkbox"> Mid-level</label>
-                        <label><input type="checkbox"> Senior</label>
+                        <label><input type="checkbox" value="Entry level"> Entry level</label>
+                        <label><input type="checkbox" value="Mid-level"> Mid-level</label>
+                        <label><input type="checkbox" value="Senior"> Senior</label>
                     </div>
                 </aside>
 
                 <div class="job-results">
-                    <p class="result-count"><strong>248 jobs</strong> Matching your search</p>
+                    <p class="result-count"><strong id="job-count">3 jobs</strong> Matching your search</p>
 
-                    <article class="job-card">
+                    <article class="job-card"
+                        data-category="Technology"
+                        data-employment="Full-time"
+                        data-workplace="Hybrid"
+                        data-experience="Mid-level"
+                        data-location="Addis Ababa"
+                        data-salary="40000">
+
                         <div class="job-card-top">
                             <span class="company-letter">F</span>
                             <span class="tag">New listing</span>
                         </div>
+
                         <h3>Frontend Developer</h3>
                         <p class="company-name">TechNova Solutions</p>
+
                         <div class="job-tags">
                             <span>Full-time</span><span>Hybrid</span><span>Mid-level</span>
                         </div>
+
                         <p class="job-description">Build accessible, responsive interfaces and work closely with product and backend teams.</p>
+
                         <div class="job-card-bottom">
-                            <div><strong>25,000-40,000 ETB</strong><small>Estimated monthly salary</small></div>
+                            <div>
+                                <strong>25,000-40,000 ETB</strong>
+                                <small>Estimated monthly salary</small>
+                            </div>
                             <a class="button" href="Job-Details.html?id=frontend">View position</a>
                         </div>
                     </article>
 
-                    <article class="job-card">
+                    <article class="job-card"
+                        data-category="Design"
+                        data-employment="Full-time,Contract"
+                        data-workplace="On-site"
+                        data-experience=""
+                        data-location="Addis Ababa"
+                        data-salary="0">
+
                         <div class="job-card-top">
                             <span class="company-letter purple">C</span>
                             <span class="tag featured">Featured</span>
                         </div>
+
                         <h3>Product &amp; UI Designer</h3>
                         <p class="company-name">Creative Labs</p>
+
                         <div class="job-tags">
                             <span>Full-time</span><span>Contract</span><span>On-site</span>
                         </div>
+
                         <p class="job-description">Shape intuitive digital experiences through user research, prototyping, and thoughtful visual design.</p>
+
                         <div class="job-card-bottom">
-                            <div><strong>Salary negotiable</strong><small>Compensation discussed at interview</small></div>
+                            <div>
+                                <strong>Salary negotiable</strong>
+                                <small>Compensation discussed at interview</small>
+                            </div>
                             <a class="button" href="Job-Details.html?id=ui-designer">View position</a>
                         </div>
                     </article>
 
-                    <article class="job-card">
+                    <article class="job-card"
+                        data-category="Business"
+                        data-employment="Full-time"
+                        data-workplace="Remote"
+                        data-experience="Entry level"
+                        data-location="Remote"
+                        data-salary="45000">
 
                         <div class="job-card-top">
-
                             <span class="company-letter green">B</span>
                             <span class="tag remote">Remote</span>
-
                         </div>
 
                         <h3>Junior Data Analyst</h3>
-
                         <p class="company-name">Bright Solutions</p>
-                        
+
                         <div class="job-tags">
                             <span>Remote</span><span>Full-time</span><span>Entry level</span>
                         </div>
+
                         <p class="job-description">Turn business data into useful insights, dashboards, and clear reports for stakeholders.</p>
+
                         <div class="job-card-bottom">
-                            <div><strong>20,000-45,000 ETB</strong><small>Estimated monthly salary</small></div>
+                            <div>
+                                <strong>20,000-45,000 ETB</strong>
+                                <small>Estimated monthly salary</small>
+                            </div>
                             <a class="button" href="Job-Details.html">View position</a>
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
-
         </section>
-
     </main>
 
     <footer class="site-footer">
         <span>© 2026 HireHub. All rights reserved.</span>
         <span>Connecting people with meaningful work.</span>
     </footer>
-    
+
     <script src="../java script/theme.js"></script>
+    <script src="../java script/Jobs.js"></script>
 </body>
 </html>

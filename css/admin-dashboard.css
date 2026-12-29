@@ -16,12 +16,17 @@ body {
     background-color: var(--bg-surface);
     padding: 18px 6%;
     border-bottom: 1px solid var(--border-color);
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
 .header-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex: 1;
 }
 
 .logo {
