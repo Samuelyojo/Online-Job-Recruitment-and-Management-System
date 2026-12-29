@@ -315,3 +315,42 @@ tr:hover td{
         padding: 20px;
     }
 }
+
+/* details that open after clicking Review */
+.details-row td,
+.details-row:hover td {
+    background-color: var(--bg-surface);
+}
+
+.details-row p {
+    margin-bottom: 6px;
+}
+
+.review-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.review-buttons button,
+.review-buttons input {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.review-buttons button {
+    background-color: var(--btn-bg);
+    color: var(--text-on-btn);
+    cursor: pointer;
+}
+
+.review-buttons button:hover {
+    background-color: var(--btn-bg-hover);
+}
+
+.status-accepted {
+    background-color: #cdeccd;
+    color: #1f5c2a;
+}
