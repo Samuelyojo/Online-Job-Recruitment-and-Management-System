@@ -204,6 +204,24 @@ footer {
     padding: 22px;
 }
 
+/*logo and dark mode */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.theme-btn {
+    margin-left: 15px;
+    flex-shrink: 0;
+}
+
 /* Smaller Screens */
 
 @media (max-width: 750px) {

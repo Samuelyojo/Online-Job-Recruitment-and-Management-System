@@ -1,15 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard | HireHub</title>
-    <link rel="stylesheet" href="../CSS/admin-dashboard.css">
+    <link rel="stylesheet" href="../css/admin-dashboard.css">
+    <link rel="stylesheet" href="../css/common Styling/style4all.css">
 </head>
+
 <body>
 
     <header class="site-header">
+
         <div class="header-content">
+
             <h2 class="logo">Hire<span>Hub</span></h2>
 
             <nav>
@@ -18,8 +24,13 @@
             </nav>
 
             <a href="Login.html" class="logout">Log out</a>
+
         </div>
+
+        <button id="theme-toggle" class="theme-btn">🌑</button>
+
     </header>
+
 
     <main class="admin-container">
 
@@ -27,6 +38,7 @@
             <h1>Admin Dashboard</h1>
             <p>Welcome back. Here is an overview of HireHub.</p>
         </div>
+
 
         <!-- Dashboard Summary -->
 
@@ -52,17 +64,19 @@
 
             <div class="summary-box">
                 <h3>Pending Requests</h3>
-                <p>12</p>
+                <p id="pending-count">12</p>
                 <small>Waiting for approval</small>
             </div>
 
         </section>
+
 
         <!-- Management and Activities -->
 
         <section class="dashboard-middle">
 
             <div class="management">
+
                 <h2>Management</h2>
                 <p>Manage the main parts of the platform.</p>
 
@@ -73,9 +87,12 @@
                     <a href="#">Job Categories</a>
                     <a href="#">View Reports</a>
                 </div>
+
             </div>
 
+
             <div class="recent-activities">
+
                 <h2>Recent Activities</h2>
 
                 <div class="activity">
@@ -97,17 +114,21 @@
                     <p>A company updated its profile.</p>
                     <small>3 days ago</small>
                 </div>
+
             </div>
 
         </section>
 
+
         <!-- Company Verification Table -->
 
         <section class="company-requests">
+
             <h2>Company Verification Requests</h2>
             <p>Review companies that have requested verification.</p>
 
             <table>
+
                 <thead>
                     <tr>
                         <th>Company Name</th>
@@ -119,12 +140,16 @@
                 </thead>
 
                 <tbody>
+
                     <tr>
                         <td>ABC Technology</td>
                         <td>abc@gmail.com</td>
                         <td>Dec 04, 2026</td>
                         <td>Pending</td>
-                        <td><a href="#">Review</a></td>
+                        <td>
+                            <button class="approve-btn">Approve</button>
+                            <button class="reject-btn">Reject</button>
+                        </td>
                     </tr>
 
                     <tr>
@@ -132,7 +157,10 @@
                         <td>bright@gmail.com</td>
                         <td>Dec 03, 2026</td>
                         <td>Pending</td>
-                        <td><a href="#">Review</a></td>
+                        <td>
+                            <button class="approve-btn">Approve</button>
+                            <button class="reject-btn">Reject</button>
+                        </td>
                     </tr>
 
                     <tr>
@@ -140,17 +168,28 @@
                         <td>creative@gmail.com</td>
                         <td>Dec 02, 2026</td>
                         <td>Approved</td>
-                        <td><a href="#">View</a></td>
+                        <td>
+                            <a href="#">View</a>
+                        </td>
                     </tr>
+
                 </tbody>
+
             </table>
+
         </section>
 
     </main>
 
+
     <footer>
         <p>&copy; 2026 HireHub. All rights reserved.</p>
     </footer>
+
+
+    <!-- JavaScript files -->
+    <script src="../java script/theme.js"></script>
+    <script src="../java script/Admin-dashboard.js"></script>
 
 </body>
 </html>
