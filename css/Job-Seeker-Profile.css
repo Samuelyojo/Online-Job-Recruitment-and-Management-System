@@ -1,0 +1,233 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+}
+
+a {
+  color: var(--btn-bg);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  padding: 0 20px;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+}
+
+nav a {
+  float: left;
+  padding: 16px 18px;
+}
+
+nav a:hover {
+  background-color: var(--btn-bg-hover);
+  text-decoration: none;
+}
+
+nav .logout {
+  float: right;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 25px auto;
+  overflow: hidden;
+}
+
+.theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  font-size: 2.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.theme-btn:hover {
+  border-color: var(--btn-bg-hover);
+  transform: translateY(-2px);
+}
+.theme-btn:active {
+  transform: scale(0.95);
+}
+
+.side {
+  float: left;
+  width: 24%;
+  text-align: center;
+}
+
+.main {
+  float: right;
+  width: 74%;
+}
+
+.card {
+  padding: 22px;
+  margin-bottom: 20px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 12px auto;
+  line-height: 70px;
+  font-size: 24px;
+  font-weight: bold;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+}
+
+.side h2 {
+  font-size: 18px;
+}
+
+.open {
+  display: inline-block;
+  padding: 3px 12px;
+  margin: 12px 0 16px 0;
+  border: 1px solid var(--btn-border);
+}
+
+.bar {
+  height: 8px;
+  margin: 6px 0 16px 0;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+}
+
+.barfill {
+  width: 65%;
+  height: 100%;
+  background-color: var(--btn-bg);
+}
+
+.menu {
+  list-style: none;
+  text-align: left;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.menu a:hover {
+  background-color: var(--btn-bg-hover);
+  text-decoration: none;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+h4 {
+  margin: 18px 0 8px 0;
+}
+
+.sub {
+  margin-bottom: 16px;
+}
+
+.field {
+  float: left;
+  width: 50%;
+  padding-right: 14px;
+  margin-bottom: 14px;
+}
+
+.wide {
+  width: 100%;
+  padding-right: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 9px 10px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+}
+
+.buttonrow {
+  clear: both;
+  padding-top: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 9px 18px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--text-on-btn);
+  background-color: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--btn-bg-hover);
+}
+
+.main ul {
+  margin-left: 20px;
+}
+
+.main li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid var(--border-color);
+}
+
+th {
+  background-color: var(--bg-surface);
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid var(--border-color);
+}

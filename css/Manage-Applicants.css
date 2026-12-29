@@ -4,16 +4,16 @@
 
 body {
     margin: 0;
-    background-color: #2b190e;
-    color: #332116;
-    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: var(--font-body);
 }
 
 .site-header {
     min-height: 72px;
     margin: 8px;
     padding: 14px 28px;
-    background-color: #f4e4d5;
+    background-color: var(--bg-surface);
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -22,7 +22,7 @@ body {
 }
 
 .brand {
-    color: #332116;
+    color: var(--text-main);
     font-size: 1.45rem;
     font-weight: bold;
     text-decoration: none;
@@ -35,26 +35,49 @@ body {
 }
 
 .main-nav a {
-    color: #765543;
+    color: var(--text-muted);
     font-size: 0.95rem;
     text-decoration: none;
 }
 
 .main-nav a:hover {
-    color: #3d2114;
+    color: var(--btn-bg-hover);
     text-decoration: underline;
 }
 
 .main-nav .nav-button {
     padding: 10px 14px;
-    background-color: #8b5038;
-    color: #ffffff;
+    background-color: var(--btn-bg);
+    color: var(--text-on-btn);
     border-radius: 7px;
     text-decoration: none;
 }
 
 .main-nav .nav-button:hover {
-    background-color: #713e2b;
+    background-color: var(--btn-bg-hover);
+}
+
+.theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  font-size: 2.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.theme-btn:hover {
+  border-color: var(--btn-bg-hover);
+  transform: translateY(-2px);
+}
+.theme-btn:active {
+  transform: scale(0.95);
 }
 
 .page-content {
@@ -65,7 +88,8 @@ body {
 .page-intro,
 .applicants-section {
     padding: 28px;
-    background-color: #f4e4d5;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
     border-radius: 10px;
 }
 
@@ -75,7 +99,7 @@ body {
 
 .eyebrow {
     margin: 0 0 8px;
-    color: #8b5038;
+    color: var(--btn-bg);
     font-size: 0.9rem;
     font-weight: bold;
     text-transform: uppercase;
@@ -90,14 +114,14 @@ p {
 
 .page-intro h1 {
     margin-bottom: 10px;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-heading);
     font-size: 2rem;
 }
 
 .page-intro > p:last-child,
 .section-heading p {
     margin-bottom: 0;
-    color: #765f50;
+    color: var(--text-muted);
     line-height: 1.6;
 }
 
@@ -110,21 +134,25 @@ p {
 
 .summary-card {
     padding: 18px 20px;
-    background-color: #f4e4d5;
+    background-color: var(--bg-card);
     border-radius: 9px;
+    border: 1px solid var(--border-color);
+}
+.summary-card:hover{
+    background-color: var(--btn-bg-hover);
 }
 
 .summary-number {
     margin-bottom: 4px;
-    color: #8b5038;
-    font-family: Georgia, "Times New Roman", serif;
+    color: var(--btn-bg);
+    font-family: var(--font-heading);
     font-size: 1.8rem;
     font-weight: bold;
 }
 
 .summary-label {
     margin-bottom: 0;
-    color: #765f50;
+    color: var(--text-muted);
 }
 
 .section-heading {
@@ -137,16 +165,16 @@ p {
 
 .section-heading h2 {
     margin-bottom: 6px;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-heading);
 }
 
 .filter-box select {
     min-width: 190px;
     padding: 10px 12px;
-    background-color: #fff8f1;
-    border: 1px solid #c9ad98;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-color);
     border-radius: 6px;
-    color: #332116;
+    color: var(--text-main);
     font-size: 0.95rem;
 }
 
@@ -157,28 +185,28 @@ p {
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #fff8f1;
+    background-color: var(--bg-card);
     text-align: left;
 }
 
 thead {
-    background-color: #e8d1bd;
+    background-color: var(--bg-surface);
 }
 
 th,
 td {
     padding: 14px 12px;
-    border-bottom: 1px solid #dfc8b5;
+    border-bottom: 1px solid var(--border-color);
     vertical-align: middle;
 }
 
 th {
-    color: #493326;
+    color: var(--text-main);
     font-size: 0.9rem;
 }
 
 td {
-    color: #594638;
+    color: var(--text-muted);
     font-size: 0.92rem;
 }
 
@@ -189,11 +217,14 @@ td strong,
 
 td strong {
     margin-bottom: 4px;
-    color: #332116;
+    color: var(--text-main);
+}
+tr:hover td{
+    background-color: var(--btn-bg-hover);
 }
 
 .applicant-email {
-    color: #8a7566;
+    color: var(--text-muted);
     font-size: 0.82rem;
 }
 
@@ -227,13 +258,13 @@ td strong {
 
 .table-link,
 .back-link a {
-    color: #83462f;
+    color: var(--btn-bg);
     font-weight: bold;
 }
 
 .table-link:hover,
 .back-link a:hover {
-    color: #522b1d;
+    color: var(--btn-bg-hover);
 }
 
 .back-link {
@@ -242,7 +273,7 @@ td strong {
 
 .site-footer {
     padding: 20px;
-    color: #dfc7b5;
+    color: var(--text-muted);
     text-align: center;
     font-size: 0.9rem;
 }

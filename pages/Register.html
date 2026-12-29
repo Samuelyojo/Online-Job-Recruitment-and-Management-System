@@ -4,8 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
+    <link rel="stylesheet" href="../css/register.css">
+
+    
+    <link rel="stylesheet" href="../css/common Styling/style4all.css">
 </head>
 <body>
+
+    <header> 
+        <div id="header-box">
+            
+            <h3>Hirehub</h3>
+           
+
+            <a href="../index.html" class="btn btn-home">Home</a>
+            <a href="../pages/Login.html" class="btn btn-login">Log In</a>
+            <button id="theme-toggle" class="theme-btn">🌑</button>
+        </div>
+    </header>
     
+    <main>
+        <div id="regFormBox">
+            <form action="../index.html" id="regForm">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" required  placeholder="Samuel">
+                
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" required  placeholder="yosef">
+                
+                <label for="email">E-mail address</label>
+                <input type="email" id="email" required  placeholder="example001@gmail.com">
+
+                <label for="phoneNum">Phone number</label>
+                <input type="tel" id="phoneNum" inputmode="numeric" pattern="^[0-9]{10}$" required  placeholder="0912457896">
+
+                <label for="userName">User name</label>
+                <input type="text" id="userName" required  placeholder="ED-sami">
+
+                <label for="password">Password</label>
+                <input type="password" required minlength="8" id="password">
+
+                <div id="employerPart">
+                    <label for="companyName">Company name</label>
+                    <input type="text" id="companyName"  placeholder="Mr.Prince">
+                    
+                    <label for="companyAddress">Company address</label>
+                    <input type="text" id="companyAddress"  placeholder="Mexico squar">
+                    
+                    <label for="companyWeb">Company's website</label>
+                    <input type="text" id="companyWeb"  placeholder="compWeb.com"> 
+                </div>
+                
+                <div id="radioBtn">
+                    <label for="Employee">Employee</label>
+                    <input type="radio" name="actorType" id="Employee" checked>
+
+                    <label for="Recruiter">Recruiter</label>
+                    <input type="radio" name="actorType" id="Recruiter">
+                </div>
+
+                <div id="Btn-container">
+                    <button type="reset" class="myBtn">Clear</button>
+                    <button type="submit" class="myBtn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HireHub. All rights reserved.</p>
+    </footer>
+    
+    <script src="../java script/theme.js"></script>
+    <script src="../java script/register.js"></script>
+    <script src="../java script/users.js"></script>
 </body>
 </html>
